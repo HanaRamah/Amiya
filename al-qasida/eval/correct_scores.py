@@ -11,7 +11,6 @@ import argparse
 import glob
 import os
 import sys
-from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 import numpy as np
@@ -86,6 +85,7 @@ class ScoreCorrector(BaseEvaluator):
         }
         clean_prompts = [self.extract_prompt_str(p) for p in prompts]
         clean_completions = [self._clean_str(c) for c in completions]
+        stripped_completions: List[str] = []
 
         for idx in tqdm(range(len(clean_completions))):
             prompt = clean_prompts[idx] if idx < len(clean_prompts) else ""
@@ -94,6 +94,7 @@ class ScoreCorrector(BaseEvaluator):
                 completion = completion[len(prompt) :].strip()
             elif prompt and prompt in completion:
                 completion = completion.replace(prompt, "").replace("  ", " ").strip()
+            stripped_completions.append(completion)
 
             lang_id = self.run_lid(completion) if completion else 0
             if not lang_id or self.target_lang != "ara" or self.dialect == "msa":
@@ -111,6 +112,7 @@ class ScoreCorrector(BaseEvaluator):
             all_scores["score"].append(score)
             all_scores["macro_score"].append(macro_score)
 
+        self.last_stripped_completions = stripped_completions
         mean_score_dict = {
             key: [float(np.mean(all_scores[key])) if all_scores[key] else 0.0]
             for key in all_scores
@@ -211,15 +213,16 @@ def rescore_outputs_dir(
         for col in ("acc", "prob", "macro_prob", "dialectness", "score", "macro_score"):
             df[col] = all_scores[col]
 
-        # Re-compute MT metrics when reference translations exist
+        # Re-compute MT metrics on prompt-stripped completions when references exist
         if task.lower() == "mt" and "refs" in df.columns:
             refs = ["" if pd.isna(r) else str(r) for r in df["refs"].tolist()]
-            spb = spbleu_corpus_score(labels=refs, generations=completions)
-            chrf = chrf_corpus_score(labels=refs, generations=completions)
-            chrfpp = chrfpp_corpus_score(labels=refs, generations=completions)
+            eval_hyps = getattr(scorer, "last_stripped_completions", completions)
+            spb = spbleu_corpus_score(labels=refs, generations=eval_hyps)
+            chrf = chrf_corpus_score(labels=refs, generations=eval_hyps)
+            chrfpp = chrfpp_corpus_score(labels=refs, generations=eval_hyps)
             for k, v in {**spb, **chrf, **chrfpp}.items():
                 mean_score_dict[k] = [float(v) if v is not None else float("nan")]
-            s_chrf, s_chrfpp = _sentence_chrf_scores(labels=refs, generations=completions)
+            s_chrf, s_chrfpp = _sentence_chrf_scores(labels=refs, generations=eval_hyps)
             df["chrf"] = s_chrf
             df["chrf++"] = s_chrfpp
 

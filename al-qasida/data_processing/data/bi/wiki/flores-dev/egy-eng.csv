@@ -1,0 +1,601 @@
+,prompt,completion,source,target_language,source_language,language
+0,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+وزير شئون الرياسة رودريجو آرياس قال أن أرياس جاله زكام خفيف.
+Translation:","Arias tested positive for a mild case of the virus, Presidential Minister Rodrigo Arias said.",FLORES-200-dev,English,Egyptian Arabic,English
+1,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الثروات الرائعة الموجودة في المعبد اختفت، لأنها اتنقلت للمتحف المصري بالقاهرة.
+Translation:","The fabulous riches of the tomb are no longer in it, but have been removed to the Egyptian Museum in Cairo.",FLORES-200-dev,English,Egyptian Arabic,English
+2,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+رياضة المشي لمسافات طويلة في النهار بتضم المسافات التي تقل عن ميلٍ واحد (كيلو ونصف متر) وحتى كمان المسافات الطويلة اللي ممكن الواحد يعملها في يوم واحد.
+Translation:",Day hiking involves distances of less than a mile up to longer distances that can be covered in a single day.,FLORES-200-dev,English,Egyptian Arabic,English
+3,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+النصيحة بتفترض أن المسافرين مش بيسرقوا، ومش بيتعدوا، أو مش بيشاركوا في السوق غير القانونية، ولا يشحذون، أو يستغلون الآخرين عشان منفعتهم الخاصة.
+Translation:","The advice assumes that travellers do not steal, trespass, participate in the illegal market, beg, or otherwise exploit other people for their own gain.",FLORES-200-dev,English,Egyptian Arabic,English
+4,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بروفنزانو وقف هؤلاء الرؤساء لما أنهى الحرب التي قادتها رينا ضد الدولة وسببت موت صليبي المافيا جيوفاني فالكون وباولو بورسيلينو سنة 1992.""
+Translation:","These bosses had been reined in by Provenzano when he put an end to the Riina-driven war against the state that claimed the lives of Mafia crusaders Giovanni Falcone and Paolo Borsellino in 1992.""",FLORES-200-dev,English,Egyptian Arabic,English
+5,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+في بعض البلاد الفدرالية زي أمريكا وكندا، ضريبة الدخل بتتفرض على المستويين الفدرالي والمحلي، وعشان كده المعدلات والفئات بتتغير من إقليم لآخر.
+Translation:","In some federal countries, such as the United States and Canada, income tax is levied both at the federal level and at the local level, so the rates and brackets can vary from region to region.",FLORES-200-dev,English,Egyptian Arabic,English
+6,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بعد لما عدا 250 سنةً بقيت شركة غينيس حاجة عالمية فخمة خالص وبتحقق دلوقتي فلوس ضخمة جدًا أكتر من 10 مليار يورو (يعني 14.7 مليار دولار أمريكي) كل سنة.
+Translation:","250 years later, Guinness has grown to a global business that turns over 10 billion euros (US$14.7 billion) every year.",FLORES-200-dev,English,Egyptian Arabic,English
+7,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+البشر كانوا بيصنعوا العدسات وبيستعملوها في التكبير من آلاف السنين.
+Translation:",Humans have been making and using lenses for magnification for thousands and thousands of years.,FLORES-200-dev,English,Egyptian Arabic,English
+8,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+اللاعب اللي يعمل عدد ضربات أقل أو التلويحات بالمضرب عشان يكمل الدورة بيفوز.
+Translation:","The player who takes the fewest strokes, or swings of the club, to complete the course wins.",FLORES-200-dev,English,Egyptian Arabic,English
+9,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الترايسراتوبس كان ممكن يستعمل منقاره القوي عشان يشيل ورق الشجر قبل ما ياكل الجذع.
+Translation:",A Triceratops could have used its strong beak to strip off the leaves before eating the trunk.,FLORES-200-dev,English,Egyptian Arabic,English
+10,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+راح اللاعب الظغير هيسوس إللي عمره 21 سنةً إلى مانشستر سيتي السنة اللي فاتت في يناير سنة 2017 من نادي بالميراس البرازيلي بمبلغ 27 مليون جنيه إسترليني.
+Translation:",21-year-old Jesus joined Manchester City last year in January 2017 from Brazilian club Palmeiras for a reported fee of £27 million.,FLORES-200-dev,English,Egyptian Arabic,English
+11,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+هي بتشبه الميه في سلوكها، وكمان شفافة جدًا زيها.
+Translation:","""It's going to behave like water. It's transparent just the way water is.",FLORES-200-dev,English,Egyptian Arabic,English
+12,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+محدش شافه خالص بعدما وصل بعشرة دقائق على ما أظن بعد ما قام بالنزول الثاني.
+Translation:",About ten minutes before it was due to land from its second approach it disapeared.,FLORES-200-dev,English,Egyptian Arabic,English
+13,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+استعملوا عربيات النقل القلابة عشان يقفلوا بيها مداخل النفق، و80 ضابط شرطة ساعدوا في توجيه سواقين العربيات عشان يغيروا الطريق.
+Translation:",Dump trucks were used to block tube entrances and assistance of 80 police were on hand to direct motorists to detours.,FLORES-200-dev,English,Egyptian Arabic,English
+14,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الجنرال جون كادوالادر ممكن يبدأ هجوم عشان يشتت الانتباه ضد الحامية البريطانية في بوردينتاون عشان يمنع أي تعزيزات.
+Translation:","General John Cadwalder would launch a diversionary attack against the British garrison at Bordentown, in order to block off any reinforcements.",FLORES-200-dev,English,Egyptian Arabic,English
+15,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الشنط المهملة هدف للسرقة، وكمان ممكن تلفت انتباه السلطات اللي بتخاف من التهديدات بوجود قنابل.
+Translation:",Unattended bags are a target for theft and can also attract attention from authorities wary of bomb threats.,FLORES-200-dev,English,Egyptian Arabic,English
+16,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+ممكن نحكم عليه بشكل مختلف لو ضيع مفاتيح عربيته وكانت عربيته هي اللي بيحاول اقتحامها.
+Translation:",He would need to be judged differently if he had lost his car keys and it was his own car that he was trying to break into.,FLORES-200-dev,English,Egyptian Arabic,English
+17,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+حديقة الاتحاد. اتبنت عشان تكون بهو لدير من القرن السبعتاشر، ومعبد سان دييجو هو المبنى الوحيد المتبقي منه.
+Translation:","Jardín de la Unión. This space was built as the atrium for a 17th-century convent, of which the Templo de San Diego is the sole surviving building.",FLORES-200-dev,English,Egyptian Arabic,English
+18,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بالنسبة لمعظم البلدان ، هتحتاج جواب عرض من المؤسسة اللي أنت عاوز تدرس فيها وإثباتًا للموارد المالية اللي هتحتاجها على الأقل للسنة الأولى من دراستك.
+Translation:","For most countries, you will need an offer letter from the institution you wish to study at, and also evidence of funds to support yourself for at least the first year of your course.",FLORES-200-dev,English,Egyptian Arabic,English
+19,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+هيئة الاتصالات والإعلام الأسترالية لقت أنه رغم أن الفيديو اتبث على الإنترنت، برنامج الأخ الأكبر منتهكش ولا حاجة من قوانين الرقابة على المحتوى عبر الإنترنت عشان الوسائط لما تخزن على موقع برنامج الأخ الأكبر الإلكتروني.
+Translation:","The ACMA also found that despite the video being streamed on the Internet, Big Brother had not breached online content censorship laws as the media had not been stored on Big Brother's website.",FLORES-200-dev,English,Egyptian Arabic,English
+20,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+مع إنها صغيرة في الحجم، بس هي بتفكر بعض الزائرين القدامى القادمين بهاواي قبل تأسيس الدولة قبل ما تبقى موجودة كل الفنادق السياحية الكبيرة وغيرها من التطويرات.
+Translation:","Though smaller, it reminds some elderly visitors of Hawaii before statehood without all the large tourist hotels and other development.",FLORES-200-dev,English,Egyptian Arabic,English
+21,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+لو أنت مش دبلوماسي، فإن العمل في الخارج معناه أن هيبقى عليك بشكلٍ عام أنك تقدم ضريبة دخل في البلد إللي قاعد فيها.
+Translation:","Unless you are a diplomat, working overseas generally means that you will have to file income tax in the country you are based in.",FLORES-200-dev,English,Egyptian Arabic,English
+22,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+في سبعة أكتوبر، فيه محرك انفصل وهما بيقلعوا دون إصابات، أوقفت روسيا استعملت طيارات Il-76 لفترةٍ قصيرةٍ بعد الحادثة دي.
+Translation:","On October 7 an engine separated on takeoff, without injuries. Russia briefly grounded Il-76s after that accident.",FLORES-200-dev,English,Egyptian Arabic,English
+23,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+العائلة ممكن تحتاج تاخد معاها عيال صغيرين في إعدادات تانية، بس قضاء اليوم في الخارج ممكن وكمان بسهولة حتى مع الرضع والأطفال اللي أقل من سن المدرسة.
+Translation:","Families with small children may need more preparations, but a day outdoors is easily possible even with babies and pre-school children.",FLORES-200-dev,English,Egyptian Arabic,English
+24,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+فن طي الورق البسيط هي أوريغامي مع وجود تقييد أنه يمكن عمل طية واحدة بس في كل مرة، وغير مسموح بالطيات الكتيرة، زي الطيات العكسية وكل الطيات ليها أماكن مباشرة.
+Translation:","Pureland origami is origami with the restriction that only one fold may be done at a time, more complex folds like reverse folds are not allowed, and all folds have straightforward locations.",FLORES-200-dev,English,Egyptian Arabic,English
+25,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+لونو كان عليها من 120 إلى 160 متر مكعّب من الوقود، لما اتحطمت ودفع الرياح الشديدة والأمواج العالية ليها عشان تصد بحائل الأمواج.
+Translation:",The Luno had 120–160 cubic metres of fuel aboard when it broke down and high winds and waves pushed it into the breakwater.,FLORES-200-dev,English,Egyptian Arabic,English
+26,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+اتوجدت المتطلبات دي عشان توفير تدفق هجرة منظمٍ بين البلدين.
+Translation:",These requirements are designed to provide an organized migratory flow between both countries.,FLORES-200-dev,English,Egyptian Arabic,English
+27,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+ممكن القيام بده باستعمال عربية عادية مع التخطيط الدقيق ولكن في نصيحة باستعمال نظام الدفع الرباعي 4x4 بدرجة كبيرة، وممكن الوصول لكتير من المواقع عن طريق نظام الدفع الرباعي اللي متزود بقاعدة عجلات عالية بس.
+Translation:",This can be done in a normal car with careful planning but a 4x4 is highly advised and many locations are only accessible with a high wheel base 4x4.,FLORES-200-dev,English,Egyptian Arabic,English
+28,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+أيام الصيف الطويلة جدًا ممكن تؤدي إلى صعوبة الحصول على قسط كافٍ من النوم  والمشاكل الصحية المرتبطة بيها.
+Translation:",The very long days in the summer can lead to problems getting sufficient sleep and associated health issues.,FLORES-200-dev,English,Egyptian Arabic,English
+29,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+لو لوحدك أو مع صديق واحد بس، حاول تقابل أشخاص تانيين وكمان تشكل مجموعة من أربعة إلى ستة أفراد عشان تاخد سعر أفضل للفرد، عشان الجولات السياحية أرخص للمجموعات الأكبر في العدد.
+Translation:","Tours are cheaper for larger groups, so if you're by yourself or with just one friend, try to meet other people and form a group of four to six for a better per-person rate.",FLORES-200-dev,English,Egyptian Arabic,English
+30,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الشبكة اللي بيكون فيها تبادل الضيافة منظمة بتربط المسافرين بالسكان اللي موجودين في المدن التي بيزورها.
+Translation:",A hospitality exchange network is the organization that connects travelers with locals in the cities they are going to visit.,FLORES-200-dev,English,Egyptian Arabic,English
+31,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+كتير منا بيلاقوا نفسهم وهما بيسمعوا برنامج تلفزيوني بيحكي لنا عن تجربة أو عملية مش هنشاركك فيها أو نطبقها بعد كده.
+Translation:",So many of us find ourselves watching a television show that informs us of a process or experience in which we will never participate or apply that knowledge.,FLORES-200-dev,English,Egyptian Arabic,English
+32,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بيتوفر في العادي عرض نطاق ترددي جودته أعلى وخدمته أفضل، وبيكون من الصعب جدًا تتجسس عليها لأنها متشفرة.
+Translation:",They normally offer higher bandwidth and better quality of service. They are encrypted and thus harder to spy on.,FLORES-200-dev,English,Egyptian Arabic,English
+33,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+أدت فلوريدا على أساس إن الفائز ليه الحق في الفوز بكل حاجة كل أصوات المندوبين الخمسة بتوعها لرومني، وكانت نتيجته إن مركزه بقى قوى وبكده يكون المرشح الأول في قايمة الحزب الجمهوري.
+Translation:","As a winner-takes-all state, Florida awarded all fifty of its delegates to Romney, pushing him ahead as the front-runner for the Republican Party nomination.",FLORES-200-dev,English,Egyptian Arabic,English
+34,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+تحدث الأوجه لأن الجانب الوحيد من كوكب الزهرة (أو من القمر) اللي بيضئ هو الجانب اللي بيواجه الشمس. مراحل كوكب الزهرة دعمت نظرية كوبرنيكوس بأن الكواكب تدور حول الشمس.
+Translation:",Phases happen because only the side of Venus (or of the Moon) facing the Sun is lighted. The phases of Venus supported the theory of Copernicus that the planets go around the Sun.,FLORES-200-dev,English,Egyptian Arabic,English
+35,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الخطوط الجوية التركية بتقدم رحلات طيران لـ 39 وجهة في 30 بلدي إفريقي من سنة 2014.
+Translation:",Turkish Airlines flies to 39 destinations in 30 African countries as of 2014.,FLORES-200-dev,English,Egyptian Arabic,English
+36,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الطبيعة العسكرية للإمبراطورية الرومانية ساعدت في تطوير التقدم الطبي.
+Translation:",The militaristic nature of the Roman empire aided in the development of medical advances.,FLORES-200-dev,English,Egyptian Arabic,English
+37,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بس أول تلسكوبات فعلية اتصنعت في أوروبا كان في آخر القرن الـ16.
+Translation:","However, the first true telescopes were made in Europe in the late 16th century.",FLORES-200-dev,English,Egyptian Arabic,English
+38,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+ده بيحصل لما الناس تروح لمكان مختلف تمامًا عن حياتهم اليومية العادية للاسترخاء والاستمتاع.
+Translation:",This is when people go to a place that is very different from their regular day-to-day life to relax and have fun.,FLORES-200-dev,English,Egyptian Arabic,English
+39,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+أنماط التفكير التجميعي هي أساليب بيستعملوها عشان حل المشاكل وبتجمع أفكار أو مجالات مختلفة عشان تلاقي حل.
+Translation:",Convergent thinking patterns are problem solving techniques that unite different ideas or fields to find a solution.,FLORES-200-dev,English,Egyptian Arabic,English
+40,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+ورغم كده، مينفعش أن ده ميكونش ضمن اهتماماتك، لأن في الغالب أماكن السياح بتتغير عشان ملء العربيات.
+Translation:","However, this shouldn't really be off your concern, because often tourists are shuffled around to fill the cars.",FLORES-200-dev,English,Egyptian Arabic,English
+41,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+على مدى قرون كتيرة ، حققت الامبراطورية الرومانية تقدم كبير في مجال الطب وشكلت الكتير من المعرفة اللي بنعرفها النهاردة.
+Translation:","Over multiple centuries, the Roman empire led to great gains in the field of medicine and formed much of the knowledge we know today.",FLORES-200-dev,English,Egyptian Arabic,English
+42,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+السهام اللي بتطلقها الأقواس الخطيرة بتاعتهم ممكن تخترق دروع الجنود الأعداء، والآشوريين قدموا أول سلاح فرسان وده كان سنة 1000 قبل الميلاد.
+Translation:","Arrows from their deadly crossbows could penetrate the armor of rival soldiers. About 1000 B.C., the Assyrians introduced the first cavalry.",FLORES-200-dev,English,Egyptian Arabic,English
+43,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بس آثار الكارثة، والاكتئاب والخوف مكنوش شرط في جلسات نشاط بدني منتظمة كل أسبوع.
+Translation:","Only the effects of catastrophizing, not depression and fear was conditional of regular weekly structured PA sessions.",FLORES-200-dev,English,Egyptian Arabic,English
+44,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+متطلبات التأشيرات وتكاليفها بيختلف على حسب البلد، والمتطلبات دي بردو بتتأثر بالبلد اللي جاية منها.
+Translation:",Visa requirements and costs vary from nation to nation and are affected by the country you come from.,FLORES-200-dev,English,Egyptian Arabic,English
+45,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+اللعبة بتتلعب على الحشيش ، الحشيش حوالين الحفرة بيتقص وبيسموه الأخضر.
+Translation:","The game is played on grass, and the grass around the hole is mown shorter and called the green.",FLORES-200-dev,English,Egyptian Arabic,English
+46,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+لما تكون في عطلة منزلية، هيكون عندك وقت كافي عشان تدلل نفسك وقضاء بعض الدقائق الإضافية عشان تحضر مشروب مميز.
+Translation:","When you're on a staycation, you have the time to treat yourself and take a few extra minutes to brew up something special.",FLORES-200-dev,English,Egyptian Arabic,English
+47,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+ده كان تغيير مهم، لأن القوى الأوروبية معدش ليها ذريعة عشان تكون حروب دينية. وهتكون حرب التلاتين عام آخر حرب تتوصف أنها حرب دينية.
+Translation:","This marked an important change, as European powers would no longer have the pretext of being religious wars. Thus, the Thirty Years' War would be the last war to be labeled a religious war.",FLORES-200-dev,English,Egyptian Arabic,English
+48,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الغولف لعبة بيستخدم فيها اللعيبة العصى عشان يضربوا الكرات عشان يدخلوها في الحفر.
+Translation:",Golf is a game in which players use clubs to hit balls into holes.,FLORES-200-dev,English,Egyptian Arabic,English
+49,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+وكل اللي عاوز يشوف أدلة على الضرر اللي حصل للمومياء في وقت محاولة شيلها من النعش هيخيب أمله لأنه ممكن بس نشوف الرأس والكتفين.
+Translation:",Anyone interested in seeing evidence of the damage to the mummy done during attempts to remove it from the coffin will be disappointed as only the head and shoulders are visible.,FLORES-200-dev,English,Egyptian Arabic,English
+50,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+رياضة المبارزة الحديثة بتتلعب على عدة مستويات، بدايتها من الطلاب اللي بيدرسوا في الجامعة وبتنهي بمنافسات الاحترافية والأولمبية.
+Translation:","The modern sport of fencing is played at many levels, from students learning at a university to professional and Olympic competition.",FLORES-200-dev,English,Egyptian Arabic,English
+51,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+كل محل فيه زاوية بيكون مليان بمجموعة مش منظمة من كروت المحمول إللي بتكون مدفوعة مقدمًا وإللي ممكن نستعملها في التليفونات العمومية أو في التليفونات العادية.
+Translation:",Every corner store is filled with a confusing array of pre-paid phone cards that can be used from pay phones or ordinary telephones.,FLORES-200-dev,English,Egyptian Arabic,English
+52,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+لازم تحجز التصاريح من البداية. ولازم تاخد تصريح عشان تقضي الليل في سيرينا.
+Translation:",Permits must be reserved in advance. You must have a permit to stay overnight at Sirena.,FLORES-200-dev,English,Egyptian Arabic,English
+53,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+حتى لو كنت واقف وسط آثار قديمة عمرها ألف سنة، سهل أن يجي في بالك أصوات وروايح المعارك اللي انتهت من مدة طويلة، وبتسمع تقريبًا صوت حوافر الخيل على الحصى وتشم رائحة الخوف اللي بيطلع من الزنازين.
+Translation:","Even standing amidst thousand year-old ruins it is easy to bring to mind the sounds and smells of battles long gone, to almost hear the clatter of hooves on the cobbles and to smell the fear rising from the dungeon pits.",FLORES-200-dev,English,Egyptian Arabic,English
+54,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الحيوانات بس اللي ليها أدمغة (مع إن كل الحيوانات مفيهاش أدمغة زي قنديل البحر مفهوش دماغ).
+Translation:","Only animals have brains (though not even all animals do; jellyfish, for example, do not have brains).",FLORES-200-dev,English,Egyptian Arabic,English
+55,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+لو عاوز تشوف الدنيا بسيطة، سواء كان ده ضروري أو أسلوب حياة أو تحدي، ففيه كذا طريقة عشان تعمل ده.
+Translation:","If you want to see the world on the cheap, for necessity, lifestyle or challenge, there are some ways to do that.",FLORES-200-dev,English,Egyptian Arabic,English
+56,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+خلل اضطراب نقص الانتباه بيأثر على علاقات الزملاء التانيين لأن الأطفال التانيين مش بيفهموا ليه هم بيتصرفوا كده، أو ليه  بينطقوا بالطريقة دى، أو أن مستوى نضجهم مختلف.
+Translation:",ADD affects relationships with other peers because other children can not understand why they act the way that they do or why they spell they way they do or that their maturity level is different.,FLORES-200-dev,English,Egyptian Arabic,English
+57,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+في سنة 1951 فيه حريق نتج عنه بقاء عدد قليل خالص من آثار الدروكغيال دزون، زي صورة زابدرونغ زغاوانغ نامغيال مثلاً.
+Translation:","In 1951, a fire caused for only some of the relics of the Drukgyal Dzong to remain, such as the image of Zhabdrung Ngawang Namgyal.",FLORES-200-dev,English,Egyptian Arabic,English
+58,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+خسر في وقت قريب قدام راونيتش في بطولة بريسبان المفتوحة.
+Translation:",He recently lost against Raonic in the Brisbane Open.,FLORES-200-dev,English,Egyptian Arabic,English
+59,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+للي مش عارفين المصطلحات الطبّيّة، الكلمتين اللي مقصود بيهم معد وملوث ليهم معاني مختلفة.
+Translation:","For those unfamiliar with medical jargon, the words infectious and contagious have distinct meanings.",FLORES-200-dev,English,Egyptian Arabic,English
+60,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+رفعت الــ ٣٠٠ عربة إضافية العدد الكلي لــ ١٣٠٠ عربة هيتم الحصول عليها للتعامل مع الزحام.
+Translation:","An additional 300 brings the total to 1,300 carriages to be acquired to relieve overcrowding.",FLORES-200-dev,English,Egyptian Arabic,English
+61,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+ممكن في العادي تجديدها بسهولة لو نفذت، وتعطي دقة مشابهة تقريبا لـكاميرا DSLR حالية.
+Translation:","It can usually be replenished fairly easily if you run out, and gives resolution roughly comparable to a current DSLR.",FLORES-200-dev,English,Egyptian Arabic,English
+62,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+غير أنه كرر تصريحه اللي فات أن قضية رو ضد ويد كانت ""قانون الأرض المستقر""، وكمان أكد أن أحكام المحكمة العليا لازم تكون متوافقة مع بعضها.
+Translation:","He did, however, reiterate his earlier statement that Roe v. Wade was the ""settled law of the land"", emphasizing the importance of consistent Supreme Court rulings.",FLORES-200-dev,English,Egyptian Arabic,English
+63,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+دا بيدي دقة قدرها أربعة أضعاف دقة 35 مم سالبة (3136 مم2 مقابل 864).
+Translation:",This gives resolution almost four times that of a 35 mm negative (3136 mm2 versus 864).,FLORES-200-dev,English,Egyptian Arabic,English
+64,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الباحث في خدمة أبحاث ""ريفت فالي"" في إثيوبيا والمؤلف الشريك في الدراسة، برهان أسفاوي قال أن كده معناه أنه يجب أن كل شيء يرجع زي ما كان.
+Translation:","That means everything has to be put back,"" said researcher at the Rift Valley Research Service in Ethiopia and a co-author of the study, Berhane Asfaw.",FLORES-200-dev,English,Egyptian Arabic,English
+65,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+التصميم التفاعلي بيبقى عاوز أن أجزاء من مشروع معينة بتكون متصلة مع بعضها، ولكن كمان أن يكون لها معنى باعتبارها كيان منفصل.
+Translation:","Interactive design requires that components of a project connect to each other, but also make sense as a separate entity.",FLORES-200-dev,English,Egyptian Arabic,English
+66,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الدين اتأسس في القرن الخمستاشر على ايد جورو ناناك (1469-1539). وجه بعده تسعة غورو تانيين.
+Translation:",The religion was founded in the 15th century by Guru Nanak (1469–1539). There followed in succession a further nine gurus.,FLORES-200-dev,English,Egyptian Arabic,English
+67,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+برده في الجو اللى بيكون دافى اكتر بتنمو البكتيريا بشكل أسرع وبتعيش بره الجسم فترة أطول.
+Translation:","Also, in warmer climates bacteria both grow more quickly and survive longer outside the body.",FLORES-200-dev,English,Egyptian Arabic,English
+68,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+ألمانيا سمت الهجوم الاسم السري ""عملية أسد البحر"". والجيش البريطاني خسر معظم أسلحته الثقيلة وإمداداته بعد ما أجلوه من دونكيرك، عشان كده كان ضعيف بدرجة كبيرة.
+Translation:","Germany code-named the attack “Operation Sealion”. Most of the British Army's heavy weapons and supplies had been lost when it evacuated from Dunkirk, so the army was fairly weak.",FLORES-200-dev,English,Egyptian Arabic,English
+69,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+اعتمد على الأبجدية الألمانية واتضاف حرف واحد هو ""Õ/õ"".
+Translation:","It was based on the German alphabet and one character ""Õ/õ"" was added.",FLORES-200-dev,English,Egyptian Arabic,English
+70,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+يمكن نخصصها عشان نخلي القراءة أسهل وكذلك مع حجم كبير جدًا من الألوان أو أقل حسب ما نحتاج.
+Translation:",It can be customized to make it easy to read and also with as much or little color as desired.,FLORES-200-dev,English,Egyptian Arabic,English
+71,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+دا بسبب أن الكهرباء المتدفقة إلى المقبس إللي هو الجزء المعدني من المصباح ممكن تصيبك بصدمة كهربائية شديدة لو لمست الجزء الداخلي من المقبس أو القاعدة المعدنية للمصباح وهو لسه جزئي في المقبس.
+Translation:",This is because electricity flowing into the socket where the metallic part of bulb sits can give you a severe electric shock if you touch the inside of the socket or the metal base of the bulb while it is still partly in the socket.,FLORES-200-dev,English,Egyptian Arabic,English
+72,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+في الغالب، هتنتهي العاصفة، اللي موجودة حوالي 645 ميل (1040 كم) غرب جزر الرأس الأخضر، قبل ما تهدد أي مناطق على اليابسة، زي ما بيقول خبراء التنبؤ المناخي.
+Translation:","The storm, situated about 645 miles (1040 km) west of the Cape Verde islands, is likely to dissipate before threatening any land areas, forecasters say.",FLORES-200-dev,English,Egyptian Arabic,English
+73,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+في الشهر اللي فات كان في احتجاجات كتيرة في بولندا لما مضت على اتفاقية مكافحة التزييف التجارية، ودا خلى الحكومة البولندية تاخد قرار بعدم التصديق على الاتفاق دلوقتي.
+Translation:","Last month, there were major protests in Poland when that country signed ACTA, which has led to the Polish government deciding not to ratify the agreement, for now.",FLORES-200-dev,English,Egyptian Arabic,English
+74,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+ممكن السياح يروحوا مواقع سياحية متنوعة في بلد معينة أو ممكن يفضلوا التركيز على منطقة واحدة بس.
+Translation:",Tourists may visit different landmarks of a particular country or they may simply opt to focus on just one area.,FLORES-200-dev,English,Egyptian Arabic,English
+75,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+أفضل طريقة عشان تشوف المواقع والحياة البرية في جزر غالاباغوس وانت في المركب، بالضبط زي ما عمل تشارلز داروين سنة 1835.
+Translation:","Seeing the sites and wildlife of the Galapagos is best done by boat, just as Charles Darwin did it in 1835.",FLORES-200-dev,English,Egyptian Arabic,English
+76,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+نعم! الملك توت عنخ آمون، اللي بياخد أحيانا لقب ""الملك توت"" أو ""الملك الصبي""، واحد من أكتر الملوك المصريين القدماء اللي مشهورين في العصر الحديث.
+Translation:","Yes! King Tutankhamun, sometimes referred to as ""King Tut"" or ""The Boy King"", is one of the most well known ancient Egyptian kings in modern times.",FLORES-200-dev,English,Egyptian Arabic,English
+77,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الدخول لجنوب أفريقيا بالعربية طريقة هايلة عشان تستمتع بجمال المنطقة وكمان عشان توصل للأماكن البعيدة عن الطرق السياحية العادية.
+Translation:",Entering Southern Africa by car is an amazing way to see all the region's beauty as well as to get to places off the normal tourist routes.,FLORES-200-dev,English,Egyptian Arabic,English
+78,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+عدد مستعملي موقع ياهو! و خدمات مايكروسوفت مجتمعة هتنافس إيه أو إل في عدد العملاء.
+Translation:",The number of users of the Yahoo! and Microsoft services combined will rival the number of AOL's customers.,FLORES-200-dev,English,Egyptian Arabic,English
+79,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+نيوت جينجريتش، رئيس مجلس النواب الأمريكي اللي فات،جه في المركز التاني بنسبة 32 بالمية.
+Translation:",Former U.S. Speaker of the House Newt Gingrich came in second with 32 percent.,FLORES-200-dev,English,Egyptian Arabic,English
+80,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+التصميم التفاعلي بيبقى عاوز أنك تعيد تقييم افتراضاتك عن الإنتاج الإعلامي وتتعلم تفكر بأساليب مش مألوفة.
+Translation:",Interactive design requires that you re-assess your assumptions about media production and learn to think in a non-linear ways.,FLORES-200-dev,English,Egyptian Arabic,English
+81,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+لازم تختار شركة الخطوط الجوية المنتظمة الخاصة بعناية.
+Translation:",You should choose your Frequent Flyer airline in an alliance carefully.,FLORES-200-dev,English,Egyptian Arabic,English
+82,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الدليل قال بعد كده أنهم لعبوا في أوراق الاختبار عشان يتهموا هال و34 تانيين من موظفي التعليم سنة 2013.
+Translation:","Evidence thereafter indicated test papers were tampered with Hall, along with 34 other education officials, was indicted in 2013.",FLORES-200-dev,English,Egyptian Arabic,English
+83,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الحقيقة أن العاصفة، اللي بتبعد 3,000 ميل تقريبا عن ميامي بفلوريدا اتعرضت لرياح قوية متواصلة وصلت أقصى سرعه ليها 40 ميل في الساعة أو 64 كم في الساعة.
+Translation:","The storm, located approximately 3,000 miles from Miami, Florida, has maximum sustained winds of 40 mph (64 kph).",FLORES-200-dev,English,Egyptian Arabic,English
+84,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+في بداية الموضوع لازم تطفي مفتاح المصباح أو تفصل الكابل.
+Translation:","First, the switch for the light fixture needs to be turned off or the cable disconnected.",FLORES-200-dev,English,Egyptian Arabic,English
+85,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+معظم ضيوف بيت الشباب كانوا من مواطني الإمارات العربية المتحدة.
+Translation:",The hostel's guests were mostly citizens of the United Arab Emirates.,FLORES-200-dev,English,Egyptian Arabic,English
+86,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+في الرنين ده، المجالات المغناطيسيّة والموجات الراديوية بتتسبب إنها تحس الذرات إنها ترسل إشارات لاسلكية دقيقة.
+Translation:","In this resonance, magnetic field and radio waves cause atoms to give off tiny radio signals.",FLORES-200-dev,English,Egyptian Arabic,English
+87,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+في السنوات الأخيرة من القرن الـ18، الفيتناميين غزوا كمبوديا كمان.
+Translation:",In the last years of the 18th century the Vietnamese also invaded Cambodia.,FLORES-200-dev,English,Egyptian Arabic,English
+88,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+أوركسترا السيمفونية الرسمية لإسطنبول جت بعدها والفرقة الإنكشارية، والمغنيين اتح إركوش ومسلم جورسيس.
+Translation:","It was followed by the Istanbul State Symphony Orchestra, a Janissary band, and the singers Fatih Erkoç and Müslüm Gürses.",FLORES-200-dev,English,Egyptian Arabic,English
+89,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الحكومة الأيرلندية بتأكد أن فيه ضرورة لإصدار تشريعٍ من البرلمان لتصحيح الوضع.
+Translation:",The Irish government is stressing the urgency of parliamentary legislation to rectify the situation.,FLORES-200-dev,English,Egyptian Arabic,English
+90,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+السيخ بيشوفوا إن ديانتهم منفصلة عن الهندوسية، مع إنهم بيعترفوا بالجذور والتقاليد الهندوسية.
+Translation:",Sikhs consider their faith to be a separate religion from Hinduism though they acknowledge its Hindu roots and traditions.,FLORES-200-dev,English,Egyptian Arabic,English
+91,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+عندي أمل أن معظم الناس يفهموا أن أفضل خيار ليهم على وقت طويل هو التعاون مع الآخرين.
+Translation:","Hopefully, most people will realise that their long term best option is to work together with others.",FLORES-200-dev,English,Egyptian Arabic,English
+92,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+مثلاً الأطفال اللي بينتموا إلى أقلية عرقية اتقال عليها أنها مبتحققش نتايج كويس في المدرسة بيبقى أداءهم برده ضعيف في المدارس بمجرد ما يعرفوا الصورة المعتادة المرتبطة بالعرق بتاعهم.
+Translation:","For instance, children who identify with a racial minority that is stereotyped as not doing well in school tend to not do well in school once they learn about the stereotype associated with their race.",FLORES-200-dev,English,Egyptian Arabic,English
+93,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+المفوض بيلاقي الكفالة لو اتقررت وبيعملها بطابع رسمي على التهم اللي يوجهها الضابط اللي نفذ الاعتقال. وبتتسجل التهم في نظام الكمبيوتر الخاص بالولاية عشان يتابعوا القضية.
+Translation:","The commissioner sets bail, if granted, and formalizes the charges filed by the arresting officer. The charges are then entered into the state's computer system where the case is tracked.",FLORES-200-dev,English,Egyptian Arabic,English
+94,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+مازال سوفوكليس وأريستوفان من الكتاب المسرحيين المشهورين وبتعتبر مسرحياتهم من بين أعظم أعمال الأدب العالمي.
+Translation:",Sophocles and Aristophanes are still popular playwrights and their plays are considered to be among the greatest works of world literature.,FLORES-200-dev,English,Egyptian Arabic,English
+95,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+برغم أن بعض العلماء كانوا بيخمنوا أنه عشان هي موجودة كمان في أحواض نهر ساراسواتي الجاف في الوقت ده، فيجب أنها تتسمى حضارة السند والساراسواتي بدل حضارة نهر السند، لكن بعض الناس بيطلق عليها الحضارة الهارابية عشان قرية هارابا اللي اتنقب فيها عن أول مواقع الحضارة دي في العشرينيات.
+Translation:","Although some scholars speculate that since the civilisation also existed in the basins of the now dried up Sarasvati River, it should be aptly called the Indus-Sarasvati Civilization, while some call it the Harappan Civilization after Harappa, the first of its sites to be excavated in the 1920s.",FLORES-200-dev,English,Egyptian Arabic,English
+96,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+تخيل، لو حابب، راجل مانكوني وبوسطني وجامايكي وسيدنيسايدر وكلهم قاعدين حوالين ترابيزة بيكلوا العشا في مطعم في تورونتو.
+Translation:","Imagine, if you will, a Mancunian, Bostonian, Jamaican and Sydneysider sitting around a table having dinner at a restaurant in Toronto.",FLORES-200-dev,English,Egyptian Arabic,English
+97,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+فيليشيا إللي كانت قبل كده عاصفة من الفئة الرابعة على مقياس سفير-سمبسون بتاع الأعاصير، ضعفت علشان انخفاض استوائي قبل ما تروح خالص يوم التلات.
+Translation:","Felicia, once a Category 4 storm on the Saffir-Simpson Hurricane Scale, weakened to a tropical depression before dissipating Tuesday.",FLORES-200-dev,English,Egyptian Arabic,English
+98,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+حوالي 1.5 مليون من الحيوانات العاشبة بيهاجروا في شهر أكتوبر كل سنة للسهول الموجودة في الجنوب وبيعبروا نهر مارا من التلال الشمالية عشان الأمطار.
+Translation:","Every year around October nearly 1.5 million herbivores travel towards the southern plains, crossing the Mara River, from the northern hills for the rains.",FLORES-200-dev,English,Egyptian Arabic,English
+99,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+حالات هطول الأمطار كان معاها عواصف رعدية وبرق متكرر.
+Translation:",Some of the rainfall was accompanied by thunderstorms and frequent lightning.,FLORES-200-dev,English,Egyptian Arabic,English
+100,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بيكيه جونيور استبعدوه بعد سباق جايزة المجر الكبرى في 2009.
+Translation:",Piquet Jr. was sacked after the 2009 Hungarian Grand Prix.,FLORES-200-dev,English,Egyptian Arabic,English
+101,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+شيء تقليدي، وريث العرش كان بيروح علطول الجيش بعد إنهاء المدرسة.
+Translation:","Traditionally, the heir to the throne would go straight into the military after finishing school.",FLORES-200-dev,English,Egyptian Arabic,English
+102,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بالمقارنة بمعظم المقابر الملكية التانية ، مقبرة توت عنخ آمون ماتستهالش الزيارة ، عشان أصغر بكتير وزخارفها قليلة.
+Translation:","Compared to most of the other royal tombs, however, the tomb of Tutankhamun is barely worth visiting, being much smaller and with limited decoration.",FLORES-200-dev,English,Egyptian Arabic,English
+103,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بصرف النظر عن الحرارة والتهاب الزور ، أنا بخير و فى حالة كويسة عشان أقوم بشغلى عن بعد.
+Translation:","""Apart from the fever and a sore throat, I feel well and in good shape to carry out my work by telecommuting.",FLORES-200-dev,English,Egyptian Arabic,English
+104,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الساعة 11:20، الحكومة قالت للناس المحتجة إنهم لازم يرجعوا للرصيف وبكده يوازنوا بين حقهم في التظاهر وحركة مرور العربيات.
+Translation:","At 11:20, the police asked the protesters to move back on to the pavement, stating that they needed to balance the right to protest with the traffic building up.",FLORES-200-dev,English,Egyptian Arabic,English
+105,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+حضارة وادي السند كانت حضارة في العصر البرونزي في شبه القارة الهندية الشمالية الغربية وكانت بتضم معظم باكستان الحديثة وكمان بعض المناطق في شمال غرب الهند وشمال شرق أفغانستان.
+Translation:",The Indus Valley Civilization was a Bronze Age civilisation in the northwest Indian subcontinent encompassing most of modern-day Pakistan and some regions in northwest India and northeast Afghanistan.,FLORES-200-dev,English,Egyptian Arabic,English
+106,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بعد حوالي ثلاثة آلاف سنة، اكتشف عالم الفلك الإيطالي جاليليو جاليلي سنة ١٦١٠، بمساعدة التلسكوب، أن الزهرة  له مراحل ، تمام زى القمر.
+Translation:","About three thousand years later, in 1610, Italian astronomer Galileo Galilei used a telescope to observe that Venus has phases, just as the moon does.",FLORES-200-dev,English,Egyptian Arabic,English
+107,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+التايلانديون احتلوا كامبوديا مرات كتير في القرن التمنتاشر ودمروا بنوم بنه سنة 1772.
+Translation:",The Thais invaded Cambodia several times in the 18th century and in 1772 they destroyed Phnom Phen.,FLORES-200-dev,English,Egyptian Arabic,English
+108,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+متنامش على مرتبة أو وسادة مفروشة على الأرض في مناطق ما تعرفش الحيوانات المحلية .
+Translation:",Do not sleep on a mattress or pad on the ground in areas where you do not know the local fauna.,FLORES-200-dev,English,Egyptian Arabic,English
+109,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+مش هنصلح سيارة أبدا، أو نبني نافورة في فنائنا الخلفي، أو نسافر إلى بيرو عشان ندرس الآثار القديمة، أو نشكل من جديد منزل جارنا.
+Translation:","We will never overhaul a car, build a fountain in our backyard, travel to Peru to examine ancient ruins, or remodel our neighbour's house.",FLORES-200-dev,English,Egyptian Arabic,English
+110,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+وعلى كل ده هتلاقي أن المؤسّسات دي فيها أغطية فخمة بتحتاجها الأسرة وممكن برده ألحفة مصنوعة يدويًا أو سرير الطراز بتاعه قديم شوية.
+Translation:","Accordingly, at the finest such establishments one is apt to find the most luxurious bedding, maybe a handmade quilt or an antique bed.",FLORES-200-dev,English,Egyptian Arabic,English
+111,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+اللغات المساعدة دي لغات مصطنعة أو مبنية سبب وجودها هو تسهيل الاتصال بين الشعوب اللي كان عندها صعوبات في عملية التواصل.
+Translation:",Auxiliary languages are artificial or constructed languages created with the intent of facilitating communication between peoples who would otherwise have difficulty communicating.,FLORES-200-dev,English,Egyptian Arabic,English
+112,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الأحداث الصحية الطويلة اللي ممكن تحصل وبتيجي بسبب شربك لكحوليات كتير  بتسبب الضرر للكبد بل وحتى العمى والموت. والخطر المحتمل بيزيد لما تستهلك الكحول المنتج بطريقة غير قانونية.
+Translation:",Possible long term health events from excessive drinking can include liver damage and even blindness and death. The potential danger is increased when consuming illegally produced alcohol.,FLORES-200-dev,English,Egyptian Arabic,English
+113,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+انضم ليهم سنة 1945 وبقي معاهم لحد سنة 1958.
+Translation:",He joined them in 1945 and stayed until 1958.,FLORES-200-dev,English,Egyptian Arabic,English
+114,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الأفراد اللي شاركوا لعقود شاركوا في تقدير نقاط قوتنا وعواطفنا، وفي نفس الوقت تقييمنا الصريح للحاجات الصعبة وكمان حالات الفشل.
+Translation:",Individuals who had been involved for several decades helped us appreciate our strengths and passions while candidly assessing difficulties and even failures.,FLORES-200-dev,English,Egyptian Arabic,English
+115,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بعد ما انتهت معركة فرنسا، بدأت ألمانيا أنها تستعد تغزو اللي اسمها جزيرة بريطانيا.
+Translation:","With the battle for France over, Germany began to get ready to invade the island of Britain.",FLORES-200-dev,English,Egyptian Arabic,English
+116,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+كيسلوسكي استمر بطل بطولة السائقين بعد السباق بعد ما خد 2250 نقطة.
+Translation:","Following the race, Keselowski remains the Drivers' Championship leader with 2,250 points.",FLORES-200-dev,English,Egyptian Arabic,English
+117,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+حيطان وأسقف كهوف التلج ممكن تنهار والشقوق ممكن تتقفل.
+Translation:",The walls and roofs of ice caves can collapse and cracks can get closed.,FLORES-200-dev,English,Egyptian Arabic,English
+118,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+عيب عدسات التكبير هو أن تعقيد الطول البؤري وعدد عناصر العدسة المطلوبة لتحقيق نطاق طول بؤري معين أكبر بكتير من  تعقيد الأطوال البؤرية الثابتة.
+Translation:",The disadvantage of zoom lenses is that the focal complexity and number of lens elements required to achieve a range of focal lengths is much greater than for prime lenses.,FLORES-200-dev,English,Egyptian Arabic,English
+119,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+إلا أن معظم الكازينوهات المذكورة فوق بتقدم مشروبات، وكتير منها بيقدم برنامج ترفيهي   رائع بيحمل اسم علامة تجارية (و بالذات الكازينوهات الكبيرة حولين منطقة ألبوكيرك وسانتا في).
+Translation:","However, nearly all of the casinos listed above serve drinks, and several of them bring in name-brand entertainment (primarily the large ones immediately surrounding Albuquerque and Santa Fe).",FLORES-200-dev,English,Egyptian Arabic,English
+120,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+المكان ممكن يكون عبارة عن مبنى تاريخي قديم فيه أثاث عتيق وأراض مشذبة وحمام سباحة.
+Translation:","The setting might be an historic old building with antique furnishings, manicured grounds and a swimming pool.",FLORES-200-dev,English,Egyptian Arabic,English
+121,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+ممكن في يوم من الأيام أحفاد أحفادك هيقفوا على قمة عالم فضائي وبسألوا عن أسلافهم القدماء؟
+Translation:","Maybe one day, your great grandchildren will be standing atop an alien world wondering about their ancient ancestors?",FLORES-200-dev,English,Egyptian Arabic,English
+122,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+ممكن تكتشف مشروب بسيط ممكن تحضره على الفطار لما ترجع لروتينك اليومي.
+Translation:",maybe you'll discover a simple beverage that you can make for breakfast when you're back to your daily routine.,FLORES-200-dev,English,Egyptian Arabic,English
+123,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+جزر كوك دي دولة جزرية بترتبط ارتباط حر بنيوزيلندا، وموجودة في بولينيزيا في وسط جنوب المحيط الهادئ.
+Translation:","The Cook Islands are an island country in free association with New Zealand, located in Polynesia, in the middle of the South Pacific Ocean.",FLORES-200-dev,English,Egyptian Arabic,English
+124,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+موسم السياحة في محطات التلال بيبقى في قمته خلال موسم الصيف الهندي في العموم.
+Translation:",The tourist season for the hill stations generally peaks during the Indian summer.,FLORES-200-dev,English,Egyptian Arabic,English
+125,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+آل جور والجنرال تومي فرانكس بيتكلموا بسرعة على العناوين إللي بيحبوها (بالنسبة لجور كان العنوان اللي عجبه لما صدرت جريدة ذي أنيون أنه هو وتيبر مارسوا أفضل جنس في حياتهم بعد هزيمته في المجمع الانتخابي سنة 2000).
+Translation:",Al Gore and General Tommy Franks casually rattle off their favorite headlines (Gore's was when The Onion reported he and Tipper were having the best sex of their lives after his 2000 Electoral College defeat).,FLORES-200-dev,English,Egyptian Arabic,English
+126,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+عشان تتعلم تعمل وسائط تفاعلية لازم يكون فيه مهارات عرفية وتقليدية جنب أدوات متخصصة في الصفوف التفاعلية (القصص المصورة وعمل تعديل على الأصوات والفيديوهات ورواية القصص... إلخ)
+Translation:","Learning to create interactive media requires conventional and traditional skills, as well as tools mastered in interactive classes (storyboarding, audio and video editing, story telling, etc.)",FLORES-200-dev,English,Egyptian Arabic,English
+127,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الطحالب بتفرز سم عصبي ممكن يشل الأعصاب في البشر والأسماك.
+Translation:",The algae produces a neurotoxin that can disable nerves in both humans and fish.,FLORES-200-dev,English,Egyptian Arabic,English
+128,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+رغم إن معظم البطاقات كويسة لعمل مكالمات لأى مكان، لكن بيتخصص بعضها في تقديم أسعار مكالمات مناسبة لمجموعات معينة من البلاد.
+Translation:","While most cards are good for calling anywhere, some specialise in providing favourable call rates to specific groups of countries.",FLORES-200-dev,English,Egyptian Arabic,English
+129,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+كل حلقة من البرنامج بتركز على موضوع في كتاب معين وبعد كده بتركز عليه عن طريق شوية قصص.
+Translation:",Each episode of the show would focus on a theme in a specific book and then explore that theme through multiple stories.,FLORES-200-dev,English,Egyptian Arabic,English
+130,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الأمير تشارلز كان هو أول فرد في العيلة الملكية في بريطانيا يكون معاه شهادة علمية.
+Translation:",Charles was the first member of the British Royal Family to be awarded a degree.,FLORES-200-dev,English,Egyptian Arabic,English
+131,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+المفروشات القديمة ، ونقص وسائل الراحة الحديثة ، وجمال الطراز العتيق  هي أيضًا جزء من شخصيتهم.
+Translation:","The old fashioned fittings, the lack of the latest amenities, and a certain graceful agedness are also part of their character.",FLORES-200-dev,English,Egyptian Arabic,English
+132,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+خدمة المنتزه (ميناي) مبتديش تصاريح دخول المنتزه قبل أكثر من شهر من ميعاد الوصول المتوقع.
+Translation:",The Park Service (MINAE) does not issue park permits more than one month in advance of anticipated arrival.,FLORES-200-dev,English,Egyptian Arabic,English
+133,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+أحد أبرز تطبيقات هذه الفئة تطبيق ترجمة Google، اللي بيسمح ليك إنك تترجم لما يكون الاتصال بالإنترنت مش متوفر بعد ما تنزل بيانات اللغة اللي عايزها.
+Translation:","One of the most prominent apps in this category is Google Translate, which allows offline translation after downloading the desired language data.",FLORES-200-dev,English,Egyptian Arabic,English
+134,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+أماكن عديدة في روتوروا بتقدم وجبة الهانجي المطلوبة على سخونة الأرض بس ممكن تتذوق وجبات هانجي تانية في في كرايستشيرش وويلنجتون وأماكن تانية.
+Translation:","Several places in Rotorua offer geothermal hangi, while other hangi can be sampled in Christchurch, Wellington and elsewhere.",FLORES-200-dev,English,Egyptian Arabic,English
+135,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+اللافتة محصلهاش ضرر مادي؛ ده عشان المتعدي استخدم تربولين أسود متزين بعلامة السلام ورسمة لقلب في تعديلاته عشان تغيير شكل حرف ال ""O"" ليبدو كحرف ""e"".
+Translation:","The sign was not physically damaged; the modification was done using black tarpaulins decorated with signs of peace and heart to alter the ""O"" to read lowercase ""e"".",FLORES-200-dev,English,Egyptian Arabic,English
+136,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+اتولد بوبيك في عاصمة كرواتيا زغرب ،  واتشهر كلاعب بارتيزان بلغراد.
+Translation:","Born in the Croatian capital, Zagreb, Bobek gained fame while playing for Partizan Belgrade.",FLORES-200-dev,English,Egyptian Arabic,English
+137,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+أوقات كتير السمك بيموت فيه عشان في سموم كتير في الميه.
+Translation:",Fish often die because of the high concentrations of the toxin in the waters.,FLORES-200-dev,English,Egyptian Arabic,English
+138,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+مباني كتيرة جميلة نسبياً للتفرج والمنظر من مبنى طويل أو من شباك محطوط بموقع  ذكي ممكن يكون جمال أخاذ.
+Translation:",Many buildings are quite beautiful to look at and the view from a tall building or from a cleverly-positioned window can be a beauty to behold.,FLORES-200-dev,English,Egyptian Arabic,English
+139,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+من بين حوالي 24,000 نيزك معروف وقع على الأرض، بان أن 34 منها بس أصلها من المريخ.
+Translation:","Out of the approximately 24,000 known meteorites to have fallen to Earth, only about 34 have been verified to be martian in origin.",FLORES-200-dev,English,Egyptian Arabic,English
+140,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+شركةإيه أو إل كانت قادرة لحد دلوقتي أنها تحرك وتطور سوق الرسائل الفورية على وتيرتها الخاصة، عشان استعمالها على نطاقٍ واسعٍ جوه أمريكا.
+Translation:","Until now, AOL has been able to move and develop the IM market at its own pace, due to its widespread use within the United States.",FLORES-200-dev,English,Egyptian Arabic,English
+141,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+في البلاد المتقدمة النهارده، اترفع مستوى توفير المبيت والفطار الفاخر لشكل فني.
+Translation:","In developed countries today, providing deluxe bed and breakfasts has been raised to a sort of art-form.",FLORES-200-dev,English,Egyptian Arabic,English
+142,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+في الغالب بيتم اعتبار تصوير الحياة البرية أمر مسلم به، ولكن زي التصوير الفوتوغرافي بشكل عام، فإن الصورة ليها ألف كلمة.
+Translation:","Wildlife photography is often taken for granted, but like photography in general, a picture is worth a thousand words.",FLORES-200-dev,English,Egyptian Arabic,English
+143,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+ممكن تكون دي خطيرة لو اللي مسافر ورا السراب، وأهدر الطاقة الثمينة والمياه الباقية.
+Translation:","These can be dangerous if the traveler pursue the mirage, wasting precious energy and remaining water.",FLORES-200-dev,English,Egyptian Arabic,English
+144,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+اشرب المشروبات الكحولية باعتدال. لأن الكحول بيأثر على الناس بأشكال مختلفة، ومهم أوي أنك تعرف حدودك.
+Translation:","Drink alcoholic drinks with moderation. Alcohol affects everyone differently, and knowing your limit is very important.",FLORES-200-dev,English,Egyptian Arabic,English
+145,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الهدف الحقيقي هي أنك تدي الشركات دي سيطرة أكبر على أسواقهم؛ يدور الأمر كله حول ربح الأموال.
+Translation:",The actual purpose is to give those companies more control over their markets; it's all about money spinning.,FLORES-200-dev,English,Egyptian Arabic,English
+146,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+تركيا الأوروبية (تراقيا الشرقية أو روميليا اللي في شبه جزيرة البلقان) هي 3% من مساحة البلد.
+Translation:",European Turkey (eastern Thrace or Rumelia in the Balkan peninsula) includes 3% of the country.,FLORES-200-dev,English,Egyptian Arabic,English
+147,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+المجتمع الأصلي ده موجود في هاو ساوند قريب من مدينة فانكوفر، وممكن الوصول ليه عن طريق التاكسي المائي المحجوز قبل كده اللي بيطلع من جزيرة جرانفيل في وسط مدينة فانكوفر.
+Translation:","This authentic community is located in Howe Sound just off Vancouver, and is easily accessed via scheduled water taxis departing Granville Island in downtown Vancouver.",FLORES-200-dev,English,Egyptian Arabic,English
+148,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بعد الظهر يوم الأربع، كانت فتحات الخزانات لسه بتسرب في الغالب عشان التمدد الحراري اللي موجود جوه الخزان.
+Translation:","As of Wednesday afternoon, the tank vents were still leaking probably from thermal expansion inside the tank.",FLORES-200-dev,English,Egyptian Arabic,English
+149,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+في الختام، قدمت فرقة رقص ""نيران الأناضول"" التركية عرض تحت اسم ""طروادة"".
+Translation:","To finish, Turkish dance group Fire of Anatolia performed the show ""Troy"".",FLORES-200-dev,English,Egyptian Arabic,English
+150,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+البروتونات شحنتها الكهربية موجبة، بس النيوترونات ملهاش شحنة، والإلكترونات شحنتها سالبة.
+Translation:",Protons have a positive electric charge while neutrons have no charge. The electrons have a negative electric charge.,FLORES-200-dev,English,Egyptian Arabic,English
+151,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+في القرن التمنتاشر، كمبوديا لقت نفسها متحاصرة بين بلدين قويين هما تايلاند و فيتنام.
+Translation:","During the 18th century Cambodia found itself squeezed between two powerful neighbors, Thailand and Vietnam.",FLORES-200-dev,English,Egyptian Arabic,English
+152,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+حط جريدلي أو ستارك وتد على بعد تقريبا 100 قدم (30 متر) قدام السياج وأمر أن محدش يضرب نار عشان يعديه ضباط الجيش.
+Translation:",Gridley or Stark placed a stake about 100 feet (30 m) in front of the fence and ordered that no one fire until the regulars passed it.,FLORES-200-dev,English,Egyptian Arabic,English
+153,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+فنوم كروم ومكانه على بعد 12 كيلومتر من مدينة سيام ريب، وهو معبد اتبنى على قمة التل في نهاية القرن التاسع خلال فترة حكم الملك ياسوفرمان.
+Translation:","Phnom Krom, 12 km southwest of Siem Reap. This hilltop temple was built at the end of the 9th century, during the reign of King Yasovarman.",FLORES-200-dev,English,Egyptian Arabic,English
+154,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+كتير من البلاد بيتكلم سكانها كلهم اللغة الإنجليزية، وفي بلاد أكتر من كده بكتيرٍ، وممكن تتوقع معرفة محدودة بالذات بين الشباب.
+Translation:","Many entire nations are completely fluent in English, and in even more you can expect a limited knowledge - especially among younger people.",FLORES-200-dev,English,Egyptian Arabic,English
+155,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+إوزاي هتسحبني جاذبية أيو؟ لو وقفت على سطح أيو، وزنك هيبقى أقل من اللي هو عليه على الأرض.
+Translation:","How would Io's gravity pull on me? If you stood on the surface of Io, you would weigh less than you do on Earth.",FLORES-200-dev,English,Egyptian Arabic,English
+156,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+عدد أصحاب اللغة الأم بيعتمد أنهم بيحسبوا متحدثي اللهجات اللي بترتبط بها من عدمه.
+Translation:",The number of native speakers varies depending on whether or not very closely related dialects are counted.,FLORES-200-dev,English,Egyptian Arabic,English
+157,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+غالبية الناس بيحجزوا أماكنهم قبل كده في وقت مبكرٍ (لأن القوارب في العادي بتكون ممتلئة خلال موسم الزحمة).
+Translation:",Most people book their place well in advance (as the boats are usually full during the high season).,FLORES-200-dev,English,Egyptian Arabic,English
+158,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الأبجدية الهنجولية اتسمت في البداية اسم ""هانمن جيونجوم""، بمعنى ""الأصوات الصحيحة عشان توجيه الناس"".
+Translation:","He originally named the Hangeul alphabet Hunmin Jeongeum, which means ""the correct sounds for the instruction of the people"".",FLORES-200-dev,English,Egyptian Arabic,English
+159,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+النظارات الشمسية ممكن يكون سعرها أقل في البلاد الأجنبية، بالذات في البلاد اللي دخلها قليل إللي بتكون فيها تكلفة العمالة بها أقل.
+Translation:","Eyeglasses can be cheaper in a foreign country, especially in low-income countries where labour costs are lower.",FLORES-200-dev,English,Egyptian Arabic,English
+160,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+القانون الفرنسي اتغير. نشاطه السياسي بدأ من وهو عنده 15 لما انضم للمقاومة الفرنسية أيام الحرب العالمية التانية.
+Translation:",French law was changed. His activism went back to age 15 when he joined the French Resistance during World War II.,FLORES-200-dev,English,Egyptian Arabic,English
+161,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+دا اتعمل عشان يتاكدوا أن الصورة بتغطي الشاشة كلها. ودا بيسموه بالتجزئة العالية.
+Translation:",This is made to ensure that the image covers the whole screen. That is called overscan.,FLORES-200-dev,English,Egyptian Arabic,English
+162,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+القهوة واحدة من السلع اللي بيستعملها ناس كتير في الدنيا دي، وممكن تلاقي ليها أنواع كثير في بلدك.
+Translation:","Coffee is one of the world's most traded commodities, and you can probably find many types in your home region.",FLORES-200-dev,English,Egyptian Arabic,English
+163,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+في الحالة دى، لو افتكرت الأمثلة السابقة للعمل الريادي والنجاحات اللي نتجت عنه ، ده ساعد الناس على الانفتاح على التغييرات الجديدة والتوجه الجديد للكنيسة المحلية.
+Translation:","In this instance, recalling previous instances of entrepreneurial behavior and resulting successes helped people to be open to new changes and new direction for the local church.",FLORES-200-dev,English,Egyptian Arabic,English
+164,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+مش شرط يكون عندك رقم محلي في المجتمع اللى بتعيش فيه. ممكن تعمل اتصال بالإنترنت عن طريق الأقمار الصناعية  في براري تشيكن ، ألاسكا، وتختار رقم يبين أنك في أريزونا المشمسة.
+Translation:","There is also no requirement that you obtain a local number from the community in which you live; you can obtain a satellite Internet connection in the wilds of Chicken, Alaska and select a number which claims you're in sunny Arizona.",FLORES-200-dev,English,Egyptian Arabic,English
+165,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+استعمال تطبيقات نظام جي بي إس على هاتفك الذكي ممكن يوفرلك طريقة سهلة ومريحة عشان التنقل في بلد غير بلدك.
+Translation:",Using GPS navigation apps on your smartphone can be the easiest and most convenient way to navigate when out of your home country.,FLORES-200-dev,English,Egyptian Arabic,English
+166,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+السبب الأساسي للظاهرة دي هو الأحلام الصافية اللي بتزود من طول المدة الزمنية اللي بتكون بين حالات حركة العين السريعة.
+Translation:",The main reason for this phenomenon is the result of the lucid dreams expanding the length of time between REM states.,FLORES-200-dev,English,Egyptian Arabic,English
+167,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+مقدم البرنامج، اللي اعتقلوه في مكان الحادث، نفى الهجوم و قال أنه استخدم القطب عشان يحمي نفسه من الزجاجات اللي رماها ما يصل إلى تلاتين شخص.
+Translation:","The presenter, who was arrested at the scene, denied the attack and claimed he used the pole to protect himself from bottles being thrown at him by up to thirty people.",FLORES-200-dev,English,Egyptian Arabic,English
+168,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+في أيامنا  دي، نادرا ما بتحجز رحلات جوية مباشرة مع شركة الطيران  من غير ما تدور على أسعار وتقارنها الأول.
+Translation:",Nowadays air travel is only rarely booked directly through the airline without first searching and comparing prices.,FLORES-200-dev,English,Egyptian Arabic,English
+169,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+رغم كده، دلوقتي فيه فنانين متمكنين فى الرسم على الجدران، وفيه كمان فعاليات عشان الكتابة على الجدران وكمان الجدران ""القانونية"" . وفي السياق ده في الغالب لوحات الكتابة على الجدران بتشبه أعمال فنية أكثر ما تشبه علامات غير مفهومة.
+Translation:","However, nowadays there are established graffiti artists, graffiti events and ""legal"" walls. Graffiti paintings in this context often resemble artworks rather than illegible tags.",FLORES-200-dev,English,Egyptian Arabic,English
+170,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بعد كده بتتقدم قائمة فيها المستضيفين اللي متاحين ودي بتكون مطبوعة و/أو عبر الإنترنت، وفي بعض الأوقات بيكون فيها مراجع وتقييمات من مسافرين كانوا في السابق.
+Translation:","A listing of available hosts is then provided either in print and/or online, sometimes with references and reviews by other travelers.",FLORES-200-dev,English,Egyptian Arabic,English
+171,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بعد ما عدا أكتر من مية ساعة شغل، اتحرق الفتيل اللي في اللمبة في الآخر، واللمبة الكهربية مش بتشتغل بعد كده.
+Translation:",After hundreds of hours of operation the filament in the bulb eventually burns out and the light bulb no longer works.,FLORES-200-dev,English,Egyptian Arabic,English
+172,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الناس إللي بتحب تستمتع بالهواء الطلق لازم يمروا بسي تو سكاي.
+Translation:","For those who enjoy outdoor activities, a trek up the Sea to Sky corridor is essential.",FLORES-200-dev,English,Egyptian Arabic,English
+173,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+المظاهرة مشيت من وايتهول حوالي الساعة 11:29، وبعد كده مرت بميدان ترافالغار على طول الستراند، وعدت بألدويتش وأعلى كينغسواي في اتجاه هولبورن وهناك كان حزب المحافظين بيعمل منتدى الربيع في فندق غرف جراند كونوت.
+Translation:","Around 11:29, the protest moved up Whitehall, past Trafalgar Square, along the Strand, passing by Aldwych and up Kingsway towards Holborn where the Conservative Party were holding their Spring Forum in the Grand Connaught Rooms hotel.",FLORES-200-dev,English,Egyptian Arabic,English
+174,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+العيال اللى بيعانوا من اضطراب نقص الانتباه بيلاقوا صعوبة  في التركيز على حاجات زى العمل المدرسي ، بس ممكن يركزوا على الحاجات اللي بيستمتعوا بيها زى اللعب أوالفرجة على الرسوم المتحركة المفضلة عندهم أو كتابة جمل من غير علامات ترقيم.
+Translation:","Children with ADD have a hard time focusing on things like school work, but they can concentrate on things they enjoy doing like playing games or watching their favorite cartoons or writing sentences without punctuation.",FLORES-200-dev,English,Egyptian Arabic,English
+175,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+قاد الجزء السوفيتي من مهمة ""أبولو سويوز"" اللي كانت علامة أنه سباق الفضاء انتهى بعد عشر سنوات.
+Translation:","Ten years later, he led the Soviet part of the Apollo–Soyuz mission symbolizing that the Space Race was over.",FLORES-200-dev,English,Egyptian Arabic,English
+176,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+سرعة فريد دلوقتي حوالي ١٠٥ميل فى الساعة ( ١٦٥ كم / الساعة) وبيتجه للشمال الغربي.
+Translation:",Fred currently has winds of 105 miles per hour (165 km/h) and is moving towards the northwest.,FLORES-200-dev,English,Egyptian Arabic,English
+177,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+جري المسافات المتوسطة رياضة رخيصة إلى حد ما؛ لكن فيه كتير من المفاهيم الخاطئة اللي تخص بعض المعدات المطلوبة عشان يشارك فيها.
+Translation:","Middle distance running is a relatively inexpensive sport; however, there are many misconceptions regarding the few pieces of equipment required to participate.",FLORES-200-dev,English,Egyptian Arabic,English
+178,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+اللغة السنسكريتية دي لغةٌ قديمةٌ وممكن تقارنها باللغة اللاتينية المستعملة في أوروبا.
+Translation:",Sanskrit is an ancient language and is comparable to the Latin language spoken in Europe.,FLORES-200-dev,English,Egyptian Arabic,English
+179,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بعض آلات تصوير الأفلام اللي بتكون متوسطة الحجم وبتستعمل تنسيق 6 × 6 سنتيمتر وبطريقة دقيقة 56 × 56 ميلمتر سالب.
+Translation:","Some medium-format film cameras use a 6 by 6 cm format, more precisely a 56 by 56 mm negative.",FLORES-200-dev,English,Egyptian Arabic,English
+180,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+تختلف طلبات تأشيرات الطلبة عموما في خطوات التقديم عن تأشيرات السياحة أو تأشيرات العمل العادية.
+Translation:",Student visas generally have different requirements and application procedures from normal tourist or business visas.,FLORES-200-dev,English,Egyptian Arabic,English
+181,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+اللي عايشين في مناطق تانية غالبًا بيبقى عندهم سبب زي الود الأسري كسبب أساسي عشان ينتقلوا لهناك، وفي الغالب بيجد الزوار سهولة إنهم يتمتعوا بالمديتة ومعاهم الاطفال.
+Translation:","Residents from other areas often cite family-friendliness as a primary reason for moving there, and visitors often find the city easy to enjoy with children around.",FLORES-200-dev,English,Egyptian Arabic,English
+182,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+كل برنامج  بيقدم توصيات عن كتب لازم العيال تدورعليها لما يروحوا مكتبتهم.
+Translation:",Each show would also provide recommendations for books that children should look for when they went to their library.,FLORES-200-dev,English,Egyptian Arabic,English
+183,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الدكتور لي قلقان بسبب التقارير اللي بتقول أن الأطفال في تركيا اتصابوا دلوقتي بإنفلونزا الطيور (A(H5N1 لكن ما عيوش.
+Translation:",Dr. Lee also expressed his concern about reports that children in Turkey have now become infected with the A(H5N1) avian influenza virus without becoming ill.,FLORES-200-dev,English,Egyptian Arabic,English
+184,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+قال طالب سابق إنه كان يستعمل اللغة العامية في الفصل، وكان بيدرس مهارات المواعدة في الملاحظات، وكان يعامل الطلاب على أنهم أصدقائه.""
+Translation:","A former student said that he 'used slang in class, taught dating skills in notes, and was just like the students' friend.'",FLORES-200-dev,English,Egyptian Arabic,English
+185,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+قائد الاسطول ده هو أولاف تريغفاسون، وهو نرويجي عاوز يرجع بلاده من السيطرة الدنماركية.
+Translation:","This fleet was led by Olaf Trygvasson, a Norwegian with ambitions to reclaim his country from Danish domination.",FLORES-200-dev,English,Egyptian Arabic,English
+186,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+رغم كده، فهي مشكلة صعب تتحل وهتاخد سنين طويلة قبل ما نشوف بناء مفاعلات اندماج ليها فايدة.
+Translation:","This, however, is a very hard problem to solve and will take many years before we see useful fusion reactors built.",FLORES-200-dev,English,Egyptian Arabic,English
+187,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+رياضة الأودية بتجمع بين السباحة والتسلق والقفز، بس بتحتاج تدريب ولو قليل نسبيًا وحالة جسمانية كويسة (لو قارناها مثلاً بتسلق الصخور أو الغوص تحت الميه أو التزلج على جبال الألب).
+Translation:","Canyoning combines elements from swimming, climbing and jumping--but requires relatively little training or physical shape to get started (compared to rock climbing, scuba diving or alpine skiing, for example).",FLORES-200-dev,English,Egyptian Arabic,English
+188,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+حاكم ولاية ماساتشوستس الي فات مت رومني فاز فى الانتخابات التمهيدية  الرئاسية للحزب الجمهوري في فلوريدا يوم الثلاث، بأكثر من ٤٦٪ من الأصوات.
+Translation:",Former Massachusetts governor Mitt Romney won the Florida Republican Party presidential primary election on Tuesday with over 46 percent of the vote.,FLORES-200-dev,English,Egyptian Arabic,English
+189,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الهانجول هي الأبجدية الوحيدة التي اخترعوها متعمدين في الاستخدام اليومي الشعبي عام 1444 في عهد الملك سيجونج (1418 - 1450).
+Translation:",Hangeul is the only purposely invented alphabet in popular daily use. The alphabet was invented in 1444 during the reign of King Sejong (1418 – 1450).,FLORES-200-dev,English,Egyptian Arabic,English
+190,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+تملأ في العموم مساحة المناطق الأكثر شعبية، زي برايت إنجل كامب غراوند اللي جنب فانطوم رانتش، بالطلبات اللي جاية في التاريخ الأول، والتي يتم فتحها للحجز.
+Translation:","Space for the most popular areas, such as the Bright Angel Campground adjacent to Phantom Ranch, generally fill up by the requests received on first date they are opened to reservations.",FLORES-200-dev,English,Egyptian Arabic,English
+191,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+لما يكون جميع الأفراد في فئة سكانية متشابهين حوالين سمة ظاهرية معينة، الأفراد دول بنسميهم ""أحاديو الشكل"".
+Translation:",When all individuals in a population are identical with regard to a particular phenotypic trait they are known as monomorphic.,FLORES-200-dev,English,Egyptian Arabic,English
+192,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+شعاعين من الضوء اتركبوا عشان يتوجهوا نحو السماء خلال فترة الليل.
+Translation:",Two beams of light have been rigged up to point skywards overnight.,FLORES-200-dev,English,Egyptian Arabic,English
+193,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+الزوجين كانوا اتجوزوا في تكساس قبل سنة وجم إلى بافالو عشان الاحتفال مع الأصدقاء والأقارب.
+Translation:",The couple had married in Texas one year ago and came to Buffalo to celebrate with friends and relatives.,FLORES-200-dev,English,Egyptian Arabic,English
+194,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+اللوحات الجدارية أو الخربشات غير المرغوبة اسمها الجرافيتي.
+Translation:",Unwanted murals or scribble is known as graffiti.,FLORES-200-dev,English,Egyptian Arabic,English
+195,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بيتمان قال أن الأحوال مش هتتحسن حتى وقت معين في الأسبوع الجاي.
+Translation:",Pittman suggested that conditions wouldn't improve until sometime next week.,FLORES-200-dev,English,Egyptian Arabic,English
+196,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+وزير الصحة قال إنه قلقان على صحة الأفراد اللي بيستغلوا الشرعية المؤقتة بتاعة المواد المتعلقة، والإدانات المتعلقة بالمخدرات من أول ما دخلت التغييرات غير الدستورية التنفيذ.
+Translation:","The Health Minister expressed concern both for the welfare of individuals taking advantage of the temporary legality of the substances involved, and for drug-related convictions handed down since the now-unconstitutional changes came into effect.",FLORES-200-dev,English,Egyptian Arabic,English
+197,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+بعد كده فاز ماروتشيدور على كابولتشر في الجولة الأخيرة
+Translation:",Maroochydore then defeated Caboolture in the Preliminary Final.,FLORES-200-dev,English,Egyptian Arabic,English
+198,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+العضو الأساسي في الجهاز الدوري هو القلب اللي بيضخ الدم.
+Translation:","The major organ of the circulatory system is the heart, which pumps the blood.",FLORES-200-dev,English,Egyptian Arabic,English
+199,"Translate from Egyptian Arabic into English. Output only the translation, do NOT output anything else before nor after it.
+لو كنت مسافر ومعاك كمبيوتر محمول أو جهاز لوحي، فخزن نسخة في ذاكرته أو قرصه (ممكن  توصلها بدون الإنترنت).
+Translation:","If traveling with a laptop or tablet, store a copy in its memory or disc (accessible without the internet).",FLORES-200-dev,English,Egyptian Arabic,English

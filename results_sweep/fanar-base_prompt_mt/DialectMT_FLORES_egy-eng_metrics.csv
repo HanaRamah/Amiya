@@ -1,0 +1,2 @@
+acc,prob,macro_prob,dialectness,score,macro_score,SpBLEU_corpus_score,ChrF_corpus_score,ChrF++_corpus_score
+0.99,0.0,0.0,0.0,0.0,0.0,0.08014913319376378,0.39433706592803125,0.37803787075765105

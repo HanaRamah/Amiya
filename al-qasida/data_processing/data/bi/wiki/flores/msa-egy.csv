@@ -1,0 +1,601 @@
+,prompt,completion,source,target_language,source_language,language
+0,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+قال وزير شئون الرئاسة رودريجو آرياس أن أرياس قد أصيب بحالة خفيفة من الفيروس.
+Translation:",وزير شئون الرياسة رودريجو آرياس قال أن أرياس جاله زكام خفيف.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+1,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+لم تعد الثروات الرائعة للمعبد موجودة بداخله، لكن تم إزالتها إلى المتحف المصري بالقاهرة.
+Translation:",الثروات الرائعة الموجودة في المعبد اختفت، لأنها اتنقلت للمتحف المصري بالقاهرة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+2,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تشمل رياضة المشي لمسافات طويلة في النهار مسافات التي تقل عن ميلٍ واحدٍ وحتى المسافات أطول التي يمكن تغطيتها في يوم واحد.
+Translation:",رياضة المشي لمسافات طويلة في النهار بتضم المسافات التي تقل عن ميلٍ واحد (كيلو ونصف متر) وحتى كمان المسافات الطويلة اللي ممكن الواحد يعملها في يوم واحد.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+3,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تفترض النصيحة أن المسافرين لا يسرقون، ولا يتعدون، أو يشاركون في السوق غير القانونية، ولا يشحذون، أو يستغلون الآخرين لصالح منفعتهم الخاصة.
+Translation:",النصيحة بتفترض أن المسافرين مش بيسرقوا، ومش بيتعدوا، أو مش بيشاركوا في السوق غير القانونية، ولا يشحذون، أو يستغلون الآخرين عشان منفعتهم الخاصة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+4,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+كبح بروفنزانو جماح هؤلاء الرؤساء عندما وضع حدًا للحرب التي قادتها رينا ضد الدولة وأودت بحياة صليبي المافيا جيوفاني فالكون وباولو بورسيلينو في عام 1992.""
+Translation:","بروفنزانو وقف هؤلاء الرؤساء لما أنهى الحرب التي قادتها رينا ضد الدولة وسببت موت صليبي المافيا جيوفاني فالكون وباولو بورسيلينو سنة 1992.""",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+5,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+في بعض البلاد الفدرالية مثل الولايات المتحدة الأمريكية وكندا، تُفرض ضريبة الدخل على المستويين الفدرالي والمحلي، ولهذا فإن المعدلات والفئات تتغير من إقليم لآخر.
+Translation:",في بعض البلاد الفدرالية زي أمريكا وكندا، ضريبة الدخل بتتفرض على المستويين الفدرالي والمحلي، وعشان كده المعدلات والفئات بتتغير من إقليم لآخر.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+6,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وبعد مرور 250 عاماً، أصبحت غينيس شركةً عالميةً تدرّ أكثر من 10 مليار يورو (ما يعادل 14.7 مليار دولار أمريكي) كل سنة.
+Translation:",بعد لما عدا 250 سنةً بقيت شركة غينيس حاجة عالمية فخمة خالص وبتحقق دلوقتي فلوس ضخمة جدًا أكتر من 10 مليار يورو (يعني 14.7 مليار دولار أمريكي) كل سنة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+7,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+كان البشر يصنعون العدسات ويستخدمونها للتكبير منذ آلاف وآلاف السنين.
+Translation:",البشر كانوا بيصنعوا العدسات وبيستعملوها في التكبير من آلاف السنين.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+8,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+اللاعب الذي يقوم بأقل عدد من الضربات، أو التلويحات بالمضرب، لإكمال الدورة يفوز.
+Translation:",اللاعب اللي يعمل عدد ضربات أقل أو التلويحات بالمضرب عشان يكمل الدورة بيفوز.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+9,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+لربما كان يمكن للترايسراتوبس استخدام منقاره القوي لإزالة أوراق الأشجار قبل أكْل الجذع.
+Translation:",الترايسراتوبس كان ممكن يستعمل منقاره القوي عشان يشيل ورق الشجر قبل ما ياكل الجذع.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+10,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+انضم هيسوس البالغ من العمر 21 عاماً إلى مانشستر سيتي العام الماضي في يناير 2017 قادماً من نادي بالميراس البرازيلي مقابل مبلغ يبلغ 27 مليون جنيه إسترليني.
+Translation:",راح اللاعب الظغير هيسوس إللي عمره 21 سنةً إلى مانشستر سيتي السنة اللي فاتت في يناير سنة 2017 من نادي بالميراس البرازيلي بمبلغ 27 مليون جنيه إسترليني.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+11,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+""ستسلك سلوك الماء. إنها شفافة تماماً كالماء.
+Translation:",هي بتشبه الميه في سلوكها، وكمان شفافة جدًا زيها.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+12,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+لقد فُقد قبل حوالي عشر دقائق من موعد وصوله إلى الأرض عند اقترابه الثاني
+Translation:",محدش شافه خالص بعدما وصل بعشرة دقائق على ما أظن بعد ما قام بالنزول الثاني.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+13,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وتم استعمال شاحنات التفريغ لإغلاق مداخل النفق، كما تم تقديم المساعدة من 80 شرطياً لتوجيه سائقي السيارات إلى الطرق الجانبية.
+Translation:",استعملوا عربيات النقل القلابة عشان يقفلوا بيها مداخل النفق، و80 ضابط شرطة ساعدوا في توجيه سواقين العربيات عشان يغيروا الطريق.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+14,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يمكن للجنرال جون كادوالادر شن هجوم لتشتيت الانتباه ضد الحامية البريطانية في بوردينتاون لمنع أي تعزيزات.
+Translation:",الجنرال جون كادوالادر ممكن يبدأ هجوم عشان يشتت الانتباه ضد الحامية البريطانية في بوردينتاون عشان يمنع أي تعزيزات.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+15,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تعد الحقائب المهملة هدفاً للسرقة، كما يمكن أن تلفت إنتباه السلطات القلقة من القنابل.
+Translation:",الشنط المهملة هدف للسرقة، وكمان ممكن تلفت انتباه السلطات اللي بتخاف من التهديدات بوجود قنابل.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+16,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ويمكن الحكم عليه بشكل مختلف إذا فقد مفاتيح سيارته وكانت سيارته هي التي يحاول اقتحامها.
+Translation:",ممكن نحكم عليه بشكل مختلف لو ضيع مفاتيح عربيته وكانت عربيته هي اللي بيحاول اقتحامها.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+17,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+حديقة الاتحاد. بُنيت لتكون بهوًا لدير من القرن السابع عشر، يعتبر معبد سان دييجو المبنى الوحيد المتبقي منه.
+Translation:",حديقة الاتحاد. اتبنت عشان تكون بهو لدير من القرن السبعتاشر، ومعبد سان دييجو هو المبنى الوحيد المتبقي منه.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+18,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+بالنسبة لمعظم الدول، ستحتاج إلى خطاب عرض من المؤسسة التي ترغب في الدراسة بها، وكذلك إثبات على وجود رصيد لإعالة نفسك في السنة الأولى من دراستك على الأقل.
+Translation:",بالنسبة لمعظم البلدان ، هتحتاج جواب عرض من المؤسسة اللي أنت عاوز تدرس فيها وإثباتًا للموارد المالية اللي هتحتاجها على الأقل للسنة الأولى من دراستك.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+19,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وجدت هيئة الاتصالات والإعلام الأسترالية أنه على الرغم من أنه تم بث الفيديو على الإنترنت، برنامج الأخ الأكبر لم ينتهك أياً من قوانين الرقابة على المحتوى عبر الإنترنت لأن الوسائط لما تخزن على موقع برنامج الأخ الأكبر الإلكتروني.
+Translation:",هيئة الاتصالات والإعلام الأسترالية لقت أنه رغم أن الفيديو اتبث على الإنترنت، برنامج الأخ الأكبر منتهكش ولا حاجة من قوانين الرقابة على المحتوى عبر الإنترنت عشان الوسائط لما تخزن على موقع برنامج الأخ الأكبر الإلكتروني.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+20,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+على الرغم من كونها أصغر حجماً، فإنها تذكّر بعض الزائرين القدامى القادمين بهاواي ما قبل قيام الدولة قبل وجود كل الفنادق السياحية الكبيرة وغيرها من التطويرات.
+Translation:",مع إنها صغيرة في الحجم، بس هي بتفكر بعض الزائرين القدامى القادمين بهاواي قبل تأسيس الدولة قبل ما تبقى موجودة كل الفنادق السياحية الكبيرة وغيرها من التطويرات.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+21,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ما لم تكن دبلوماسيًا، فإن العمل في الخارج يعني أنه سيتعين عليك بشكلٍ عامٍ تقديم ضريبةِ دخلٍ في البلد الذي تُقيم فيه.
+Translation:",لو أنت مش دبلوماسي، فإن العمل في الخارج معناه أن هيبقى عليك بشكلٍ عام أنك تقدم ضريبة دخل في البلد إللي قاعد فيها.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+22,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+في السابع من أكتوبر، انفَصل مُحركٌ عند الإقلاع دون إصابات، أوقفت روسيا استخدام طائرات Il-76 لفترةٍ قصيرةٍ بعد وقوع الحادث.
+Translation:",في سبعة أكتوبر، فيه محرك انفصل وهما بيقلعوا دون إصابات، أوقفت روسيا استعملت طيارات Il-76 لفترةٍ قصيرةٍ بعد الحادثة دي.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+23,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+قد تحتاج العائلة التي تصطحب أطفالاً صغاراً إلى المزيد من الإعدادات، لكن ما زال قضاء اليوم في الخارج أمراً ممكناً بسهولة حتى مع الرضع والأطفال دون سن المدرسة.
+Translation:",العائلة ممكن تحتاج تاخد معاها عيال صغيرين في إعدادات تانية، بس قضاء اليوم في الخارج ممكن وكمان بسهولة حتى مع الرضع والأطفال اللي أقل من سن المدرسة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+24,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+الأوريجامي البسيط نمط من الأوريجامي إلا إنه يمكن طيه مرة واحدة فقط، ولا يُسمح بالطيات الأعقد مثل الطيات العكسية، وجميع الطيات لها مواقع واضحة.
+Translation:",فن طي الورق البسيط هي أوريغامي مع وجود تقييد أنه يمكن عمل طية واحدة بس في كل مرة، وغير مسموح بالطيات الكتيرة، زي الطيات العكسية وكل الطيات ليها أماكن مباشرة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+25,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+احتوت لونو على من 120 إلى 160 متراً مكعّباً من الوقود على متنها، عند تحطمها ودفع الرياح الشديدة والأمواج العالية لها لتصطدم بحائل الأمواج.
+Translation:",لونو كان عليها من 120 إلى 160 متر مكعّب من الوقود، لما اتحطمت ودفع الرياح الشديدة والأمواج العالية ليها عشان تصد بحائل الأمواج.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+26,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تم نشأة هذه المتطلبات لتوفير تدفق هجرةٍ مُنظمٍ بين البلدين.
+Translation:",اتوجدت المتطلبات دي عشان توفير تدفق هجرة منظمٍ بين البلدين.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+27,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ويمكن القيام بذلك باستخدام سيارة عادية مع التخطيط الدقيق ولكن ينصح باستخدام نظام الدفع الرباعي 4x4 بدرجة كبيرة، ويمكن الوصول إلى العديد من المواقع باستخدام نظام الدفع الرباعي المزود بقاعدة عجلات عالية فقط.
+Translation:",ممكن القيام بده باستعمال عربية عادية مع التخطيط الدقيق ولكن في نصيحة باستعمال نظام الدفع الرباعي 4x4 بدرجة كبيرة، وممكن الوصول لكتير من المواقع عن طريق نظام الدفع الرباعي اللي متزود بقاعدة عجلات عالية بس.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+28,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يمكن أن تؤدي الأيام الطويلة جدًا في الصيف إلى مشاكل في الحصول على قسط كافٍ من النوم والمشكلات الصحية المرتبطة.
+Translation:",أيام الصيف الطويلة جدًا ممكن تؤدي إلى صعوبة الحصول على قسط كافٍ من النوم  والمشاكل الصحية المرتبطة بيها.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+29,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+إذا كنت بمفردك أو مع صديق واحد فقط، حاول أن تقابل أشخاصاً آخرين وأن تشكل مجموعة من أربعة إلى ستة أفراد لكي تحصل على سعر أفضل للفرد، ذلك لأن الجولات السياحية أرخص للمجموعات الأكبر عدداً.
+Translation:",لو لوحدك أو مع صديق واحد بس، حاول تقابل أشخاص تانيين وكمان تشكل مجموعة من أربعة إلى ستة أفراد عشان تاخد سعر أفضل للفرد، عشان الجولات السياحية أرخص للمجموعات الأكبر في العدد.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+30,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تمثل شبكة تبادل الضيافة منظمة تربط المسافرين بالسكان المحليين في المدن التي سيزورونها.
+Translation:",الشبكة اللي بيكون فيها تبادل الضيافة منظمة بتربط المسافرين بالسكان اللي موجودين في المدن التي بيزورها.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+31,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+إن العديد منا يجدون أنفسهم في مشاهدة برنامج تلفزيوني يخبرنا بعمليةٍ أو تجربةٍ لن نشارك فيها أو نطبقها على الإطلاق.
+Translation:",كتير منا بيلاقوا نفسهم وهما بيسمعوا برنامج تلفزيوني بيحكي لنا عن تجربة أو عملية مش هنشاركك فيها أو نطبقها بعد كده.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+32,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+توفر عادة عرض نطاق ترددي أعلى وجودة خدمة أفضل، من الصعب التجسس عليها فهي مشفرة.
+Translation:",بيتوفر في العادي عرض نطاق ترددي جودته أعلى وخدمته أفضل، وبيكون من الصعب جدًا تتجسس عليها لأنها متشفرة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+33,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+منحت فلوريدا، بوصفها ولاية فائزة تحصل على كل شيء، جميع أصوات مندوبيها الخمسين لرومني، ما قوى مركزه ليصبح المرشح الأول في قائمة ترشيحات الحزب الجمهوري.
+Translation:",أدت فلوريدا على أساس إن الفائز ليه الحق في الفوز بكل حاجة كل أصوات المندوبين الخمسة بتوعها لرومني، وكانت نتيجته إن مركزه بقى قوى وبكده يكون المرشح الأول في قايمة الحزب الجمهوري.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+34,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تحدث ""الأوجه"" لأن الجانب الوحيد من كوكب الزهرة (أو من القمر) الذي يُضاء هو الجانب المواجه للشمس. دعمت مراحل كوكب الزهرة نظرية ""كوبرنيكوس"" بأن الكواكب تدور حول الشمس.
+Translation:",تحدث الأوجه لأن الجانب الوحيد من كوكب الزهرة (أو من القمر) اللي بيضئ هو الجانب اللي بيواجه الشمس. مراحل كوكب الزهرة دعمت نظرية كوبرنيكوس بأن الكواكب تدور حول الشمس.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+35,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تقدم الخطوط الجوية التركية رحلات طيران إلى 39 وجهة في 30 دولة أفريقية، وذلك اعتباراً من 2014.
+Translation:",الخطوط الجوية التركية بتقدم رحلات طيران لـ 39 وجهة في 30 بلدي إفريقي من سنة 2014.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+36,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ساعدت الطبيعة العسكرية للإمبراطورية الرومانية في تطوير التقدم الطبي.
+Translation:",الطبيعة العسكرية للإمبراطورية الرومانية ساعدت في تطوير التقدم الطبي.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+37,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+لكن أول تلسكوبات حقيقية قد صُنعت في أوروبا في أواخر القرن الـ16.
+Translation:",بس أول تلسكوبات فعلية اتصنعت في أوروبا كان في آخر القرن الـ16.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+38,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يذهب السائحون في هذا النوع من السياحة يذهب إلى مكان مختلف للغاية عما اعتادوه في حياتهم اليومية بهدف الاسترخاء والاستمتاع.
+Translation:",ده بيحصل لما الناس تروح لمكان مختلف تمامًا عن حياتهم اليومية العادية للاسترخاء والاستمتاع.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+39,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+أنماط التفكير التجميعي هي أساليب لحل المشاكل تجمع أفكار أو مجالات مختلفة لإيجاد حل.
+Translation:",أنماط التفكير التجميعي هي أساليب بيستعملوها عشان حل المشاكل وبتجمع أفكار أو مجالات مختلفة عشان تلاقي حل.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+40,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ومع ذلك، لا ينبغي أن يكون هذا خارج شواغلك، لأنه غالباً ما يتم تغيير أماكن السياح لملء السيارات.
+Translation:",ورغم كده، مينفعش أن ده ميكونش ضمن اهتماماتك، لأن في الغالب أماكن السياح بتتغير عشان ملء العربيات.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+41,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+حققت الإمبراطورية الرومانية على مدى قرون عديدة مكاسب كبيرة في مجال الطب وشكّلت قدرًا كبيرًا من المعرفة التي لدينا اليوم.
+Translation:",على مدى قرون كتيرة ، حققت الامبراطورية الرومانية تقدم كبير في مجال الطب وشكلت الكتير من المعرفة اللي بنعرفها النهاردة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+42,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يمكن أن تخترق السهام المُطلقة من الأقواس القاتلة دروع الجنود المتنافسين. قدم الآشوريون أول سلاح فرسان في حوالي عام 1000 قبل الميلاد.
+Translation:",السهام اللي بتطلقها الأقواس الخطيرة بتاعتهم ممكن تخترق دروع الجنود الأعداء، والآشوريين قدموا أول سلاح فرسان وده كان سنة 1000 قبل الميلاد.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+43,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+فقط آثار الكارثة، وليس الاكتئاب والخوف كانت شرطًا في جلسات PA المنتظمة أسبوعياً.
+Translation:",بس آثار الكارثة، والاكتئاب والخوف مكنوش شرط في جلسات نشاط بدني منتظمة كل أسبوع.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+44,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تتفاوت متطلبات التأشيرات وتكاليفها باختلاف الدول، وتتأثر أيضاً تلك المتطلبات بالدولة الآتي منها.
+Translation:",متطلبات التأشيرات وتكاليفها بيختلف على حسب البلد، والمتطلبات دي بردو بتتأثر بالبلد اللي جاية منها.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+45,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تُمارَس اللعبة على العشب، ويُقصّ العشب المحيط بالحفرة وتُسمّى ""الخضراء"".
+Translation:",اللعبة بتتلعب على الحشيش ، الحشيش حوالين الحفرة بيتقص وبيسموه الأخضر.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+46,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+عندما تكون في عطلة منزلية، يكون لديك وقت كافٍ لتدليل نفسك وقضاء بعضاً من الدقائق الإضافية لتحضير مشروب مميز.
+Translation:",لما تكون في عطلة منزلية، هيكون عندك وقت كافي عشان تدلل نفسك وقضاء بعض الدقائق الإضافية عشان تحضر مشروب مميز.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+47,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+كان ذلك بمثابةِ تغييرٍ مهمٍ، حيث لم يعد لدى القوى الأوروبية ذريعة لكونها حروباً دينية. وهكذا، ستكون حرب الثلاثين عاماً آخر حربٍ توصف بأنها حرب دينية.
+Translation:",ده كان تغيير مهم، لأن القوى الأوروبية معدش ليها ذريعة عشان تكون حروب دينية. وهتكون حرب التلاتين عام آخر حرب تتوصف أنها حرب دينية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+48,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+الغولف لعبة يستخدم فيها اللاعبون العصيّ لضرب كرات محاولةً لإدخالها في الثقوب.
+Translation:",الغولف لعبة بيستخدم فيها اللعيبة العصى عشان يضربوا الكرات عشان يدخلوها في الحفر.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+49,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وكل من يرغب في رؤية أدلة على الضرر الذي لحق بالمومياء أثناء محاولات إزالتها من النعش سوف يخيب أمله لأنه يمكن رؤية الرأس والكتفين فقط
+Translation:",وكل اللي عاوز يشوف أدلة على الضرر اللي حصل للمومياء في وقت محاولة شيلها من النعش هيخيب أمله لأنه ممكن بس نشوف الرأس والكتفين.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+50,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تُلعب رياضة المبارزة الحديثة على عدة مستويات، ابتداءً من الطلاب الذين يدرسون في الجامعة وانتهاءً بمنافسات الاحترافية والأولمبية.
+Translation:",رياضة المبارزة الحديثة بتتلعب على عدة مستويات، بدايتها من الطلاب اللي بيدرسوا في الجامعة وبتنهي بمنافسات الاحترافية والأولمبية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+51,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يحتوي كل متجر بقالة على صف مُربك من بطاقات الهاتف المدفوعة مُقدماً التي يمكن استخدامها في الهواتف العمومية أو في الهواتف العادية.
+Translation:",كل محل فيه زاوية بيكون مليان بمجموعة مش منظمة من كروت المحمول إللي بتكون مدفوعة مقدمًا وإللي ممكن نستعملها في التليفونات العمومية أو في التليفونات العادية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+52,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يجب حجز التصاريح مقدماً. يجب أن تحصل على تصريح لقضاء الليل في سيرينا.
+Translation:",لازم تحجز التصاريح من البداية. ولازم تاخد تصريح عشان تقضي الليل في سيرينا.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+53,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وحتى لو كنت واقفاً وسط آثار عمرها ألف سنة، فمن السهل أن يحضر في ذهنك أصوات وروائح المعارك التي مرت منذ فترةٍ طويلةٍ، وأن تسمع تقريباً صوت الثرثرة على القلنسوة على الحصى وأن نشم رائحة الخوف الذي يتصاعد من حفر الزنزانة.
+Translation:",حتى لو كنت واقف وسط آثار قديمة عمرها ألف سنة، سهل أن يجي في بالك أصوات وروايح المعارك اللي انتهت من مدة طويلة، وبتسمع تقريبًا صوت حوافر الخيل على الحصى وتشم رائحة الخوف اللي بيطلع من الزنازين.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+54,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+فقط الحيوانات لديها أدمغة (على الرغم من أن جميع الحيوانات ليست لديها أدمغة؛ قنديل البحر، على سبيل المثال، ليس لديه أدمغة).
+Translation:",الحيوانات بس اللي ليها أدمغة (مع إن كل الحيوانات مفيهاش أدمغة زي قنديل البحر مفهوش دماغ).,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+55,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+إذا أردت السفر بثمن بخس، للضرورة، أو كنمط حياة أو كتحدٍ، فهناك بعض الطرق للقيام بذلك.
+Translation:",لو عاوز تشوف الدنيا بسيطة، سواء كان ده ضروري أو أسلوب حياة أو تحدي، ففيه كذا طريقة عشان تعمل ده.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+56,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يؤثر اضطراب نقص الانتباه على العلاقات مع الأقران لأن الأطفال الآخرين لا يمكنهم فهم سبب تصرفاتهم أو تكلمهم بطريقة معينة أو أن مستوى نضجهم مختلف.
+Translation:",خلل اضطراب نقص الانتباه بيأثر على علاقات الزملاء التانيين لأن الأطفال التانيين مش بيفهموا ليه هم بيتصرفوا كده، أو ليه  بينطقوا بالطريقة دى، أو أن مستوى نضجهم مختلف.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+57,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+في عام 1951 أدى حريق إلى بقاء القليل من آثار الدروكغيال دزون، كصورة زابدرونغ زغاوانغ نامغيال على سبيل المثال.
+Translation:",في سنة 1951 فيه حريق نتج عنه بقاء عدد قليل خالص من آثار الدروكغيال دزون، زي صورة زابدرونغ زغاوانغ نامغيال مثلاً.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+58,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+خسر مؤخرًا أمام راونيتش في بطولة بريسبان المفتوحة.
+Translation:",خسر في وقت قريب قدام راونيتش في بطولة بريسبان المفتوحة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+59,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+لغير الملمّين بالمصطلحات الطبّيّة، كلمتا معدٍ وسارٍ لهما معنيان مختلفتان.
+Translation:",للي مش عارفين المصطلحات الطبّيّة، الكلمتين اللي مقصود بيهم معد وملوث ليهم معاني مختلفة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+60,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ترفع ٣٠٠ عربة إضافية العدد الإجمالي إلى ١٣٠٠ عربة سوف يتم الحصول عليها لمعالجة الاكتظاظ.
+Translation:",رفعت الــ ٣٠٠ عربة إضافية العدد الكلي لــ ١٣٠٠ عربة هيتم الحصول عليها للتعامل مع الزحام.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+61,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يمكن عادةً تجديدها بسهولة إلى حد ما إذا نفذت، وتعطي دقة مماثلة تقريباً لـكاميرا DSLR حالية.
+Translation:",ممكن في العادي تجديدها بسهولة لو نفذت، وتعطي دقة مشابهة تقريبا لـكاميرا DSLR حالية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+62,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+إلا أنه كرر تصريحه السابق بأن قضية رو ضد ويد كانت ""قانون الأرض المستقر""، مشددًا على أهمية اتساق أحكام المحكمة العليا.
+Translation:","غير أنه كرر تصريحه اللي فات أن قضية رو ضد ويد كانت ""قانون الأرض المستقر""، وكمان أكد أن أحكام المحكمة العليا لازم تكون متوافقة مع بعضها.",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+63,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وهذا يعطي دقة تعادل أربعة أضعاف دقة 35 مم سالبة (3136 مم2 مقابل 864).
+Translation:",دا بيدي دقة قدرها أربعة أضعاف دقة 35 مم سالبة (3136 مم2 مقابل 864).,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+64,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+قال الباحث في خدمة أبحاث ""ريفت فالي"" في إثيوبيا والمؤلف الشريك في الدراسة، ""برهان أسفاو"":-""يعني ذلك أنه يجب إعادة كل شيء كما كان"".
+Translation:","الباحث في خدمة أبحاث ""ريفت فالي"" في إثيوبيا والمؤلف الشريك في الدراسة، برهان أسفاوي قال أن كده معناه أنه يجب أن كل شيء يرجع زي ما كان.",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+65,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+التصميم التفاعلي يتطلب أن تكون أجزاء من مشروع ما متصلة ببعضها البعض، ولكن أيضاً أن يكون لها معنى ككيان منفصل.
+Translation:",التصميم التفاعلي بيبقى عاوز أن أجزاء من مشروع معينة بتكون متصلة مع بعضها، ولكن كمان أن يكون لها معنى باعتبارها كيان منفصل.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+66,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+أُسس الدين في القرن الخامس عشر على يد ""جورو ناناك"" (1469-1539). خلفه من بعده تسعة ""غورو"" آخرين.
+Translation:",الدين اتأسس في القرن الخمستاشر على ايد جورو ناناك (1469-1539). وجه بعده تسعة غورو تانيين.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+67,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+كما أنه في الأجواء الأكثر حرارةً تنمو الجراثيم بسرعةٍ أكبر وتعيش لفترات أطول خارج الجسم.
+Translation:",برده في الجو اللى بيكون دافى اكتر بتنمو البكتيريا بشكل أسرع وبتعيش بره الجسم فترة أطول.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+68,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+أطلقت ألمانيا على الهجوم الاسم السري ""عملية أسد البحر"". فَقَد الجيش البريطاني معظم أسلحته الثقيلة وإمداداته عند إجلائه من دونكيرك، لذلك فقد كان ضعيفاً إلى حدٍ كبير.
+Translation:","ألمانيا سمت الهجوم الاسم السري ""عملية أسد البحر"". والجيش البريطاني خسر معظم أسلحته الثقيلة وإمداداته بعد ما أجلوه من دونكيرك، عشان كده كان ضعيف بدرجة كبيرة.",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+69,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ولقد استند إلى الأبجدية الألمانية وأضيف حرف واحد هو ""Õ/õ"".
+Translation:","اعتمد على الأبجدية الألمانية واتضاف حرف واحد هو ""Õ/õ"".",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+70,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يمكن تخصيصها لجعل القراءة أسهل وكذلك مع أكبر قدر من الألوان أو أقل حسب الحاجة.
+Translation:",يمكن نخصصها عشان نخلي القراءة أسهل وكذلك مع حجم كبير جدًا من الألوان أو أقل حسب ما نحتاج.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+71,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وذلك لأن الكهرباء المتدفقة إلى المقبس حيث الجزء المعدني من المصباح يمكن أن تصيبك بصدمة كهربائية شديدة إذا لمست الجزء الداخلي من المقبس أو القاعدة المعدنية للمصباح بينما لا يزال جزئياً في المقبس.
+Translation:",دا بسبب أن الكهرباء المتدفقة إلى المقبس إللي هو الجزء المعدني من المصباح ممكن تصيبك بصدمة كهربائية شديدة لو لمست الجزء الداخلي من المقبس أو القاعدة المعدنية للمصباح وهو لسه جزئي في المقبس.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+72,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+على الأرجح، ستتبدّد العاصفة، التي تقع حوالي 645 ميلاً (1040 كم) غرب جزر الرأس الأخضر، قبل أن تهدّد أي مناطق على اليابسة، حسب قول خبراء التنبؤ المناخي.
+Translation:",في الغالب، هتنتهي العاصفة، اللي موجودة حوالي 645 ميل (1040 كم) غرب جزر الرأس الأخضر، قبل ما تهدد أي مناطق على اليابسة، زي ما بيقول خبراء التنبؤ المناخي.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+73,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+في الشهر المنقضي، شهدت بولندا احتجاجات كبرى عندما وقعت تلك الدولة على اتفاقية مكافحة التزييف التجارية، الأمر الذي أدى إلى اتخاذ الحكومة البولندية قراراً بعدم التصديق على الاتفاق في الوقت الراهن.
+Translation:",في الشهر اللي فات كان في احتجاجات كتيرة في بولندا لما مضت على اتفاقية مكافحة التزييف التجارية، ودا خلى الحكومة البولندية تاخد قرار بعدم التصديق على الاتفاق دلوقتي.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+74,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ربما يرتاد السائحون مواقع سياحية متنوعة في بلد ما أو قد يفضلون التركيز على منطقة واحدة فحسب.
+Translation:",ممكن السياح يروحوا مواقع سياحية متنوعة في بلد معينة أو ممكن يفضلوا التركيز على منطقة واحدة بس.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+75,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+أفضل طريقة لمشاهدة المواقع والحياة البرية في جزر غالاباغوس بالقارب، بالضبط كما فعل تشارلز داروين في عام 1835.
+Translation:",أفضل طريقة عشان تشوف المواقع والحياة البرية في جزر غالاباغوس وانت في المركب، بالضبط زي ما عمل تشارلز داروين سنة 1835.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+76,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+نعم! يُعتبر الملك توت عنخ آمون، الذي يُطلق عليه أحياناً لقب ""الملك توت"" أو ""الملك الصبي""، من أحد أكثر الملوك المصريين القدماء شهرة في العصر الحديث.
+Translation:","نعم! الملك توت عنخ آمون، اللي بياخد أحيانا لقب ""الملك توت"" أو ""الملك الصبي""، واحد من أكتر الملوك المصريين القدماء اللي مشهورين في العصر الحديث.",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+77,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+الدخول إلى جنوب أفريقيا بالسّيارة هو طريقةٌ رائعةٌ لمشاهدة كل جمال المنطقة بالإضافة إلى الوصول إلى الأماكن خارج الطرق السياحية المعتادة.
+Translation:",الدخول لجنوب أفريقيا بالعربية طريقة هايلة عشان تستمتع بجمال المنطقة وكمان عشان توصل للأماكن البعيدة عن الطرق السياحية العادية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+78,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+عدد مستخدمي موقع ياهو! و خدمات مايكروسوفت مجتمعة ستنافس إيه أو إل في عدد العملاء.
+Translation:",عدد مستعملي موقع ياهو! و خدمات مايكروسوفت مجتمعة هتنافس إيه أو إل في عدد العملاء.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+79,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+حل نيوت جينجريتش، رئيس مجلس النواب الأمريكي السابق، في المرتبة الثانية بنسبة 32%.
+Translation:",نيوت جينجريتش، رئيس مجلس النواب الأمريكي اللي فات،جه في المركز التاني بنسبة 32 بالمية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+80,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+التصميم التفاعلي يتطلب أن تعيد تقييم افتراضاتك عن الإنتاج الإعلامي وأن تفكر بأساليب خارجة عن المألوف.
+Translation:",التصميم التفاعلي بيبقى عاوز أنك تعيد تقييم افتراضاتك عن الإنتاج الإعلامي وتتعلم تفكر بأساليب مش مألوفة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+81,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يجب عليك اختيار شركة الخطوط الجوية المنتظمة الخاصة بعناية.
+Translation:",لازم تختار شركة الخطوط الجوية المنتظمة الخاصة بعناية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+82,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+أشار الدليل تبعاً لذلك أنه تم التلاعب بأوراق الاختبار مع هال و34 آخرين من موظفي التعليم، اللذين تم اتهامهم في 2013.
+Translation:",الدليل قال بعد كده أنهم لعبوا في أوراق الاختبار عشان يتهموا هال و34 تانيين من موظفي التعليم سنة 2013.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+83,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+الحد الأقصى للرياح المتواصلة للعاصفة، التي تبعد تقريباً 3,000 ميل عن ميامي، فلوريدا، هو 40 ميل/ساعة (64 كم/ساعة).
+Translation:","الحقيقة أن العاصفة، اللي بتبعد 3,000 ميل تقريبا عن ميامي بفلوريدا اتعرضت لرياح قوية متواصلة وصلت أقصى سرعه ليها 40 ميل في الساعة أو 64 كم في الساعة.",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+84,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+أولاً، يجب أن تطفئ مفتاح المصباح أو تفصل الكابل.
+Translation:",في بداية الموضوع لازم تطفي مفتاح المصباح أو تفصل الكابل.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+85,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وكان معظم نزلاء الفندق من مواطني دولة الإمارات العربية المتحدة.
+Translation:",معظم ضيوف بيت الشباب كانوا من مواطني الإمارات العربية المتحدة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+86,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+في هذا الرنين، تجعل المجالات المغناطيسيّة والموجات الراديويّة الذرّات تبعث إشارات راديو دقيقة.
+Translation:",في الرنين ده، المجالات المغناطيسيّة والموجات الراديوية بتتسبب إنها تحس الذرات إنها ترسل إشارات لاسلكية دقيقة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+87,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+في السنوات الأخيرة من القرن الـ18، غزا الفيتناميّون أيضاً كمبوديا.
+Translation:",في السنوات الأخيرة من القرن الـ18، الفيتناميين غزوا كمبوديا كمان.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+88,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وتبعتها أوركسترا الدولة السيمفونية في اسطنبول، والفرقة الإنكشارية، والمغنيين اتح إركوش ومسلم جورسيس.
+Translation:",أوركسترا السيمفونية الرسمية لإسطنبول جت بعدها والفرقة الإنكشارية، والمغنيين اتح إركوش ومسلم جورسيس.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+89,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+كما تؤكّد الحكومة الأيرلندية على الضرورة الملحّة لتشريعٍ برلمانيٍ لتصحيح الوضع.
+Translation:",الحكومة الأيرلندية بتأكد أن فيه ضرورة لإصدار تشريعٍ من البرلمان لتصحيح الوضع.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+90,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يعتبر السيخ إيمانهم ديانة منفصلة عن الهندوسية، على الرغم من أنهم يعترفون بالجذور والتقاليد الهندوسية.
+Translation:",السيخ بيشوفوا إن ديانتهم منفصلة عن الهندوسية، مع إنهم بيعترفوا بالجذور والتقاليد الهندوسية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+91,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+على أمل أن يُدرك معظم الناس أن أفضل خياراتهم على المدى الطويل العمل معاً.
+Translation:",عندي أمل أن معظم الناس يفهموا أن أفضل خيار ليهم على وقت طويل هو التعاون مع الآخرين.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+92,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+على سبيل المثال، يميل الأطفال الذين ينتمون إلى أقلية عرقية يخضع أفرادها للتنميط بأنهم لا يحققون نتائج جيدة في المدرسة إلى الأداء غير الجيد في المدرسة بمجرد معرفتهم بالصورة النمطية المرتبطة بعرقهم.
+Translation:",مثلاً الأطفال اللي بينتموا إلى أقلية عرقية اتقال عليها أنها مبتحققش نتايج كويس في المدرسة بيبقى أداءهم برده ضعيف في المدارس بمجرد ما يعرفوا الصورة المعتادة المرتبطة بالعرق بتاعهم.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+93,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يحدد المفوض الكفالة إذا تقررت ويضفي الطابع الرسمي على التهم التي يوجهها الضابط الذي أجرى الاعتقال. ثم تسجل التهم في نظام الكمبيوتر الخاص بالولاية حيث يجري تعقب القضية.
+Translation:",المفوض بيلاقي الكفالة لو اتقررت وبيعملها بطابع رسمي على التهم اللي يوجهها الضابط اللي نفذ الاعتقال. وبتتسجل التهم في نظام الكمبيوتر الخاص بالولاية عشان يتابعوا القضية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+94,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يُعد سوفوكليس وأريستوفان من كتاب المسرحيات المشهورين حتى الآن وتعد مسرحياتهما من أعظم الأعمال في الأدب العالمي.
+Translation:",مازال سوفوكليس وأريستوفان من الكتاب المسرحيين المشهورين وبتعتبر مسرحياتهم من بين أعظم أعمال الأدب العالمي.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+95,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+على الرغم من تكهّن بعض العلماء بأنه نظراً لوجودها أيضاً في أحواض نهر ساراسواتي الجاف الآن، فيجب أن تسمى حضارة السند والساراسواتي بدلاً من حضارة نهر السند، بينما يطلق عليها البعض الحضارة الهارابية نسبةً لقرية هارابا حيث تم التنقيب عن أول مواقع تلك الحضارة في العشرينيات.
+Translation:",برغم أن بعض العلماء كانوا بيخمنوا أنه عشان هي موجودة كمان في أحواض نهر ساراسواتي الجاف في الوقت ده، فيجب أنها تتسمى حضارة السند والساراسواتي بدل حضارة نهر السند، لكن بعض الناس بيطلق عليها الحضارة الهارابية عشان قرية هارابا اللي اتنقب فيها عن أول مواقع الحضارة دي في العشرينيات.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+96,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تخيّل، إن صح التعبي، رجلاً مانكوني وبوسطناني وجامايكي وسيدنيسايدر جالسين حول طاولة يتناولون العشاء في مطعم في تورونتو.
+Translation:",تخيل، لو حابب، راجل مانكوني وبوسطني وجامايكي وسيدنيسايدر وكلهم قاعدين حوالين ترابيزة بيكلوا العشا في مطعم في تورونتو.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+97,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+فيليشيا، التي كانت ذات يوم عاصفة من الفئة الرابعة على مقياس سفير-سمبسون للأعاصير، ضعفت بتأثير منخفض استوائي قبل أن تتبدد يوم الثلاثاء.
+Translation:",فيليشيا إللي كانت قبل كده عاصفة من الفئة الرابعة على مقياس سفير-سمبسون بتاع الأعاصير، ضعفت علشان انخفاض استوائي قبل ما تروح خالص يوم التلات.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+98,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يهاجر حوالي 1.5 مليون من الحيوانات العاشبة في شهر تشرين الأول من كل عام إلى السهول الجنوبية، عابرون نهر مارا، من التلال الشمالية من أجل الأمطار.
+Translation:",حوالي 1.5 مليون من الحيوانات العاشبة بيهاجروا في شهر أكتوبر كل سنة للسهول الموجودة في الجنوب وبيعبروا نهر مارا من التلال الشمالية عشان الأمطار.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+99,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وقد صاحب بعض حالات هطول الأمطار عواصف رعدية وبرق متكرر.
+Translation:",حالات هطول الأمطار كان معاها عواصف رعدية وبرق متكرر.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+100,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تم استبعاد بيكيه جونيور بعد سباق جائزة المجر الكبرى في 2009
+Translation:",بيكيه جونيور استبعدوه بعد سباق جايزة المجر الكبرى في 2009.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+101,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تقليدياً، كان وريث العرش يذهب مباشرة إلى الجيش بعد إنهاء المدرسة.
+Translation:",شيء تقليدي، وريث العرش كان بيروح علطول الجيش بعد إنهاء المدرسة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+102,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+بالمقارنة مع معظم المقابر الملكية الأخرى، فإن مقبرة توت عنخ آمون بالكاد تستحق الزيارة، لكونها أصغر بكثير وذات زخارف محدودة.
+Translation:",بالمقارنة بمعظم المقابر الملكية التانية ، مقبرة توت عنخ آمون ماتستهالش الزيارة ، عشان أصغر بكتير وزخارفها قليلة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+103,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+""بصرف النظر عن الحمى والتهاب الحلق، أشعر أنني بحالة جيدة وفي حالة جيدة للقيام بعملي من خلال العمل عن بعد.
+Translation:",بصرف النظر عن الحرارة والتهاب الزور ، أنا بخير و فى حالة كويسة عشان أقوم بشغلى عن بعد.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+104,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+طلبت الشرطة عند الساعة 11:20 من المحتجين العودة إلى الرصيف، مبينّة أنه يجب عليهم الموازنة بين الحق في التظاهر مع ازدياد الحركة المرورية.
+Translation:",الساعة 11:20، الحكومة قالت للناس المحتجة إنهم لازم يرجعوا للرصيف وبكده يوازنوا بين حقهم في التظاهر وحركة مرور العربيات.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+105,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+كانت حضارة وادي السند حضارةً في العصر البرونزي في شبه القارة الهندية الشمالية الغربية وكانت تضم معظم باكستان الحديثة وبعض المناطق في شمال غرب الهند وشمال شرق أفغانستان.
+Translation:",حضارة وادي السند كانت حضارة في العصر البرونزي في شبه القارة الهندية الشمالية الغربية وكانت بتضم معظم باكستان الحديثة وكمان بعض المناطق في شمال غرب الهند وشمال شرق أفغانستان.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+106,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+بعد حوالي ثلاثة آلاف عام، في عام 1610، استخدم عالم الفلك الإيطالي غاليليو غاليلي تلسكوباً ليلاحظ أن كوكب الزهرة له أطوار، تماماً مثل القمر.
+Translation:",بعد حوالي ثلاثة آلاف سنة، اكتشف عالم الفلك الإيطالي جاليليو جاليلي سنة ١٦١٠، بمساعدة التلسكوب، أن الزهرة  له مراحل ، تمام زى القمر.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+107,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+احتل التايلانديون كامبوديا عدة مرات في القرن الثامن عشر ودمروا بنوم بنه عام 1772.
+Translation:",التايلانديون احتلوا كامبوديا مرات كتير في القرن التمنتاشر ودمروا بنوم بنه سنة 1772.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+108,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+لا تنم على فرشٍ أو لبادةٍ على الأرض في الأماكن التي لست على دراية فيها بالحيوانات المحلية.
+Translation:",متنامش على مرتبة أو وسادة مفروشة على الأرض في مناطق ما تعرفش الحيوانات المحلية .,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+109,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+لن نصلح سيارة أبدًا، أو نبني نافورة في فنائنا الخلفي، أو نسافر إلى بيرو لدراسة الآثار القديمة، أو نعيد تشكيل منزل جارنا.
+Translation:",مش هنصلح سيارة أبدا، أو نبني نافورة في فنائنا الخلفي، أو نسافر إلى بيرو عشان ندرس الآثار القديمة، أو نشكل من جديد منزل جارنا.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+110,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وبناءً على ذلك، تجد في أرقى هذه المؤسّسات أفخر أغطية للأسرّة، وربما لحافاً مصنوعاً يدويّاً أو سريراً عتيق الطّراز.
+Translation:",وعلى كل ده هتلاقي أن المؤسّسات دي فيها أغطية فخمة بتحتاجها الأسرة وممكن برده ألحفة مصنوعة يدويًا أو سرير الطراز بتاعه قديم شوية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+111,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+اللغات المساعدة هي لغات مصطنعة أو مبنية تم إنشاؤها بقصد تسهيل الاتصال بين الشعوب التي كانت تواجه صعوبات في التواصل بخلاف ذلك.
+Translation:",اللغات المساعدة دي لغات مصطنعة أو مبنية سبب وجودها هو تسهيل الاتصال بين الشعوب اللي كان عندها صعوبات في عملية التواصل.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+112,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ويمكن أن تشمل الأحداث الصحية الطويلة الأجل المحتملة الناجمة عن الإفراط في شرب المشروبات الكحولية إلحاق الضرر بالكبد بل وحتى العمى والموت. يزداد الخطر المحتمل عند استهلاك الكحول المنتج بشكل غير قانوني.
+Translation:",الأحداث الصحية الطويلة اللي ممكن تحصل وبتيجي بسبب شربك لكحوليات كتير  بتسبب الضرر للكبد بل وحتى العمى والموت. والخطر المحتمل بيزيد لما تستهلك الكحول المنتج بطريقة غير قانونية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+113,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+انضم إليهم عام 1945 وبقي حتى عام 1958.
+Translation:",انضم ليهم سنة 1945 وبقي معاهم لحد سنة 1958.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+114,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+لقد ساعدنا الأفراد الذين شاركوا لعدة عقود في تقدير نقاط قوتنا وعواطفنا، وفي نفس الوقت تقييمنا الصريح للصعوبات بل وحتى الإخفاقات.
+Translation:",الأفراد اللي شاركوا لعقود شاركوا في تقدير نقاط قوتنا وعواطفنا، وفي نفس الوقت تقييمنا الصريح للحاجات الصعبة وكمان حالات الفشل.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+115,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+مع انتهاء معركة فرنسا، بدأت ألمانيا في الاستعداد لغزو ما يُعرف بجزيرة بريطانيا.
+Translation:",بعد ما انتهت معركة فرنسا، بدأت ألمانيا أنها تستعد تغزو اللي اسمها جزيرة بريطانيا.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+116,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يظل كيسلوسكي بطل بطولة السائقين بعد السباق بعدد نقاط 2250 نقطة.
+Translation:",كيسلوسكي استمر بطل بطولة السائقين بعد السباق بعد ما خد 2250 نقطة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+117,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يمكن أن تنهار جدران وسقوف الكهوف الجليدية ويمكن أن تنغلق شقوقها.
+Translation:",حيطان وأسقف كهوف التلج ممكن تنهار والشقوق ممكن تتقفل.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+118,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+أحد عيوب عدسات التكبير هو أن التعقيد البؤري وعدد عناصر العدسة المطلوبة لتحقيق نطاق من الأطوال البؤرية أكبر بكثير من تلك المطلوبة للعدسات الأولية.
+Translation:",عيب عدسات التكبير هو أن تعقيد الطول البؤري وعدد عناصر العدسة المطلوبة لتحقيق نطاق طول بؤري معين أكبر بكتير من  تعقيد الأطوال البؤرية الثابتة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+119,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+مع ذلك، فكل الكازينوهات المذكورة في اللائحة أعلاه تقريباً تقدم مشروبات، ومعظمها يجلب ترفيهاً يحمل علامات تجارية (وبالأساس تلك الكبيرة منها والتي تحيط بألبوكويرك وسانتا في مباشرةً).
+Translation:",إلا أن معظم الكازينوهات المذكورة فوق بتقدم مشروبات، وكتير منها بيقدم برنامج ترفيهي   رائع بيحمل اسم علامة تجارية (و بالذات الكازينوهات الكبيرة حولين منطقة ألبوكيرك وسانتا في).,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+120,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+رُبما المكان عبارة عن مبنى تاريخي قديم مع أثاث عتيق وأراضٍ مشذبة وحمام سباحةٍ.
+Translation:",المكان ممكن يكون عبارة عن مبنى تاريخي قديم فيه أثاث عتيق وأراض مشذبة وحمام سباحة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+121,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ربما يوماً ما، سيقف أحفاد أحفادك على قمة عالم فضائي ويتساءلون عن أسلافهم القدامى؟
+Translation:",ممكن في يوم من الأيام أحفاد أحفادك هيقفوا على قمة عالم فضائي وبسألوا عن أسلافهم القدماء؟,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+122,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ربما تكتشف مشروباً بسيطاً يمكنك تحضيره على الإفطار عندما تعود إلى روتينك اليومي.
+Translation:",ممكن تكتشف مشروب بسيط ممكن تحضره على الفطار لما ترجع لروتينك اليومي.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+123,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+جزر كوك هي دولة جزرية مرتبطة بشكل حر بنيوزيلندا، وتقع في بولينيزيا وسط جنوب المحيط الهادئ.
+Translation:",جزر كوك دي دولة جزرية بترتبط ارتباط حر بنيوزيلندا، وموجودة في بولينيزيا في وسط جنوب المحيط الهادئ.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+124,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يبلغ موسم السياحة في محطات التلال ذروته عامةً أثناء الصيف الهندي.
+Translation:",موسم السياحة في محطات التلال بيبقى في قمته خلال موسم الصيف الهندي في العموم.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+125,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+آل غور والجنرال تومي فرانكس يتحدثان في عجالة بشأن العناوين المفضلة لديهما (كان المفضل لغور عندما أصدرت جريدة ذي أنيون أنه هو وتيبر يمارسان أفضل جنس في حياتهما بعد هزيمته في المجمع الانتخابي عام 2000).
+Translation:",آل جور والجنرال تومي فرانكس بيتكلموا بسرعة على العناوين إللي بيحبوها (بالنسبة لجور كان العنوان اللي عجبه لما صدرت جريدة ذي أنيون أنه هو وتيبر مارسوا أفضل جنس في حياتهم بعد هزيمته في المجمع الانتخابي سنة 2000).,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+126,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+لتعلم إنشاء وسائط تفاعلية يجب أن يكون هنالك مهارات عُرفية وتقليدية بالإضافة إلى أدوات متخصصة في الصفوف التفاعلية (القصص المصورة، تعديل على الأصوات والفيديوهات، رواية القصص... إلخ)
+Translation:",عشان تتعلم تعمل وسائط تفاعلية لازم يكون فيه مهارات عرفية وتقليدية جنب أدوات متخصصة في الصفوف التفاعلية (القصص المصورة وعمل تعديل على الأصوات والفيديوهات ورواية القصص... إلخ),FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+127,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تفرز الطحالب سماً عصبياً يمكنه شل الأعصاب في البشر والأسماك.
+Translation:",الطحالب بتفرز سم عصبي ممكن يشل الأعصاب في البشر والأسماك.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+128,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تتخصص بعض البطاقات في تقديم أسعار مكالمات مواتية لمجموعات محددة من البلدان، في حين أن معظم البطاقات جيدة للاتصال بأي مكان.
+Translation:",رغم إن معظم البطاقات كويسة لعمل مكالمات لأى مكان، لكن بيتخصص بعضها في تقديم أسعار مكالمات مناسبة لمجموعات معينة من البلاد.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+129,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تركز كل حلقة من البرنامج على موضوع في كتاب معين ثم تستكشفه من خلال عدة قصص.
+Translation:",كل حلقة من البرنامج بتركز على موضوع في كتاب معين وبعد كده بتركز عليه عن طريق شوية قصص.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+130,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+كان الأمير تشارلز هو أول فردٍ في العائلة الملكية البريطانية يحصل على شهادة علمية.
+Translation:",الأمير تشارلز كان هو أول فرد في العيلة الملكية في بريطانيا يكون معاه شهادة علمية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+131,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تمثّل تركيبات الأثاث قديمة الطراز وعدم توافر وسائل الراحة الحديثة وجمال الطراز العتيق سمة مميزة لطابعها.
+Translation:",المفروشات القديمة ، ونقص وسائل الراحة الحديثة ، وجمال الطراز العتيق  هي أيضًا جزء من شخصيتهم.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+132,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+لا تُصدر خدمة المنتزه (ميناي) تصاريح دخول المنتزه قبل أكثر من شهر من الوصول المتوقع.
+Translation:",خدمة المنتزه (ميناي) مبتديش تصاريح دخول المنتزه قبل أكثر من شهر من ميعاد الوصول المتوقع.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+133,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+أحد أبرز تطبيقات هذه الفئة تطبيق ترجمة Google، الذي يسمح لك بالترجمة أثناء عدم الاتصال بالإنترنت بعد تنزيل بيانات اللغة التي تريدها.
+Translation:",أحد أبرز تطبيقات هذه الفئة تطبيق ترجمة Google، اللي بيسمح ليك إنك تترجم لما يكون الاتصال بالإنترنت مش متوفر بعد ما تنزل بيانات اللغة اللي عايزها.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+134,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تقدم عدة أماكن في روتوروا وجبة الهانجي المطهية بسخونة الأرض بينما يمكن تذوق وجبات هانجي أخرى في كرايستشيرش وويلنجتون وأماكن أخرى.
+Translation:",أماكن عديدة في روتوروا بتقدم وجبة الهانجي المطلوبة على سخونة الأرض بس ممكن تتذوق وجبات هانجي تانية في في كرايستشيرش وويلنجتون وأماكن تانية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+135,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+لم يمسس اللافتة ضرر مادي؛ ذلك لأن المتعدي استخدم تربولين أسود مزيناً بعلامة السلام ورسمة لقلب في تعديلاته لتغيير شكل حرف ال""O"" ليبدو كحرف ""e"".
+Translation:","اللافتة محصلهاش ضرر مادي؛ ده عشان المتعدي استخدم تربولين أسود متزين بعلامة السلام ورسمة لقلب في تعديلاته عشان تغيير شكل حرف ال ""O"" ليبدو كحرف ""e"".",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+136,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ولد بوبيك في العاصمة الكرواتية ""زغرب""، واشتُهِر أثناء لعبه مع بارتيزان بلغراد.
+Translation:",اتولد بوبيك في عاصمة كرواتيا زغرب ،  واتشهر كلاعب بارتيزان بلغراد.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+137,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+كثيراً ما يموت السمك بسبب التركز العالي للسموم في المياه.
+Translation:",أوقات كتير السمك بيموت فيه عشان في سموم كتير في الميه.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+138,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+العديد من المبانى جميلةٌ إلى حدٍ ما ويمكن أن يكون المنظر من مبنى طويل أو من نافذةٍ ذات موقع ذكي أمرًا رائعاً للنظر.
+Translation:",مباني كتيرة جميلة نسبياً للتفرج والمنظر من مبنى طويل أو من شباك محطوط بموقع  ذكي ممكن يكون جمال أخاذ.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+139,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+من بين ما يقرب من 24,000 نيزك معروف سقط على الأرض، جرى التحقق من أن أصل حوالي 34 فقط من المريخ.
+Translation:","من بين حوالي 24,000 نيزك معروف وقع على الأرض، بان أن 34 منها بس أصلها من المريخ.",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+140,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+كانت شركة ""إيه أو إل""، حتّى الآن، قادرة على تحريك وتطوير سوق الرسائل الفورية على وتيرتها الخاصة، نظراً لاستخدامها على نطاقٍ واسعٍ داخلَ الولايات المتحدة.
+Translation:",شركةإيه أو إل كانت قادرة لحد دلوقتي أنها تحرك وتطور سوق الرسائل الفورية على وتيرتها الخاصة، عشان استعمالها على نطاقٍ واسعٍ جوه أمريكا.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+141,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+في البلدان المتقدمة اليوم، تم رفع مستوى المبيت والإفطار الفاخر إلى شكل فني.
+Translation:",في البلاد المتقدمة النهارده، اترفع مستوى توفير المبيت والفطار الفاخر لشكل فني.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+142,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+غالبًا ما يتم اعتبار تصوير الحياة البرية أمراً مسلماً به، ولكن مثل التصوير الفوتوغرافي بشكل عام، فإن الصورة تساوي ألف كلمة.
+Translation:",في الغالب بيتم اعتبار تصوير الحياة البرية أمر مسلم به، ولكن زي التصوير الفوتوغرافي بشكل عام، فإن الصورة ليها ألف كلمة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+143,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+قد تكون هذه خطيرة إذا سعى المسافر وراء السراب، وأهدر الطاقة الثمينة والمياه المتبقية.
+Translation:",ممكن تكون دي خطيرة لو اللي مسافر ورا السراب، وأهدر الطاقة الثمينة والمياه الباقية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+144,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+قم بشرب المشروبات الروحية باعتدال. يؤثر الكحول على الجميع بأشكال مختلفة، ومن المهم جدأ معرفة حدودك.
+Translation:",اشرب المشروبات الكحولية باعتدال. لأن الكحول بيأثر على الناس بأشكال مختلفة، ومهم أوي أنك تعرف حدودك.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+145,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+الغاية الحقيقية هي أن تعطي تلك الشركات سيطرة أكبر على أسواقهم؛ يدور الأمر كله حول ربح الأموال.
+Translation:",الهدف الحقيقي هي أنك تدي الشركات دي سيطرة أكبر على أسواقهم؛ يدور الأمر كله حول ربح الأموال.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+146,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تركيا الأوروبية (تراقيا الشرقية أو روميليا في شبه جزيرة البلقان) فتضم 3% من البلاد.
+Translation:",تركيا الأوروبية (تراقيا الشرقية أو روميليا اللي في شبه جزيرة البلقان) هي 3% من مساحة البلد.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+147,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ويقع هذا المجتمع الأصلى فى هاو ساوند بالقرب من مدينة فانكوفر، ويسهل الوصول إليه عبر التاكسى المائى المحجوز مسبقًا الذي يُقلع من جزيرة جرانفيل فى وسط مدينة فانكوفر.
+Translation:",المجتمع الأصلي ده موجود في هاو ساوند قريب من مدينة فانكوفر، وممكن الوصول ليه عن طريق التاكسي المائي المحجوز قبل كده اللي بيطلع من جزيرة جرانفيل في وسط مدينة فانكوفر.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+148,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ابتداءً من بعد ظهر الأربعاء، كانت فتحات الخزانات ما تزال تسرب غالباً بسبب التمدد الحراري داخل الخزان.
+Translation:",بعد الظهر يوم الأربع، كانت فتحات الخزانات لسه بتسرب في الغالب عشان التمدد الحراري اللي موجود جوه الخزان.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+149,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وفي الختام، قدمت فرقة رقص ""نيران الأناضول"" التركية عرضاً تحت اسم ""طروادة"".
+Translation:","في الختام، قدمت فرقة رقص ""نيران الأناضول"" التركية عرض تحت اسم ""طروادة"".",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+150,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+للبروتونات شحنة كهربية موجبة، بينما النيوترونات ليس لها شحنة، أما الإلكترونات فشحنتها سالبة.
+Translation:",البروتونات شحنتها الكهربية موجبة، بس النيوترونات ملهاش شحنة، والإلكترونات شحنتها سالبة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+151,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+خلال القرن الثامن عشر، وجدت كمبوديا نفسها محاصرة بين جارتين قويتين؛ وهما: تايلاند و فيتنام.
+Translation:",في القرن التمنتاشر، كمبوديا لقت نفسها متحاصرة بين بلدين قويين هما تايلاند و فيتنام.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+152,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وضع جريدلي أو ستارك وتدًا على بعد حوالي 100 قدم (30 مترًا) أمام السياج وأمر ألا يطلق أحد النار حتى يعبره ضباط الجيش.
+Translation:",حط جريدلي أو ستارك وتد على بعد تقريبا 100 قدم (30 متر) قدام السياج وأمر أن محدش يضرب نار عشان يعديه ضباط الجيش.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+153,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+فنوم كروم، على بعد 12 كيلومتر من مدينة سيام ريب. بُنى هذا المعبد الموجود على قمة التل في نهاية القرن التاسع أثناء فترة حكم الملك ياسوفرمان.
+Translation:",فنوم كروم ومكانه على بعد 12 كيلومتر من مدينة سيام ريب، وهو معبد اتبنى على قمة التل في نهاية القرن التاسع خلال فترة حكم الملك ياسوفرمان.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+154,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+العديد من الدول بأكملها تتحدث الإنكليزية بطلاقةٍ، وفي دول أكثر من ذلك بكثيرٍ، يمكنك أن تتوقع معرفةً محدودةً - وخاصةً بين الشباب.
+Translation:",كتير من البلاد بيتكلم سكانها كلهم اللغة الإنجليزية، وفي بلاد أكتر من كده بكتيرٍ، وممكن تتوقع معرفة محدودة بالذات بين الشباب.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+155,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+كيف ستسحبني جاذبية أيو؟ إذا وقفت على سطح أيو، سيصبح وزنك أقل مما هو عليه على الأرض.
+Translation:",إوزاي هتسحبني جاذبية أيو؟ لو وقفت على سطح أيو، وزنك هيبقى أقل من اللي هو عليه على الأرض.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+156,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يعتمد عدد أصحاب اللغة الأم على احتساب متحدثي اللهجات المرتبطة بها من عدمه.
+Translation:",عدد أصحاب اللغة الأم بيعتمد أنهم بيحسبوا متحدثي اللهجات اللي بترتبط بها من عدمه.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+157,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يحجز معظم الناس أماكنهم مسبقاً في وقتٍ مبكرٍ (لأن القوارب عادةً ما تكون ممتلئةً خلال موسم الذروة).
+Translation:",غالبية الناس بيحجزوا أماكنهم قبل كده في وقت مبكرٍ (لأن القوارب في العادي بتكون ممتلئة خلال موسم الزحمة).,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+158,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+أطلق على الأبجدية الهنجولية في البداية اسم ""هانمن جيونجوم""، أي ""الأصوات الصحيحة لتوجيه الناس"".
+Translation:","الأبجدية الهنجولية اتسمت في البداية اسم ""هانمن جيونجوم""، بمعنى ""الأصوات الصحيحة عشان توجيه الناس"".",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+159,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يمكن للنظارات الشمسية أن تكون أقل سعراً في البلاد الأجنبية، خاصة في البلاد منخفضة الدخل التي تكون تكلفة العمالة بها أقل.
+Translation:",النظارات الشمسية ممكن يكون سعرها أقل في البلاد الأجنبية، بالذات في البلاد اللي دخلها قليل إللي بتكون فيها تكلفة العمالة بها أقل.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+160,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تغير القانون الفرنسي. يعود نشاطه السياسي إلى سن 15 عندما انضم إلى المقاومة الفرنسية أثناء الحرب العالمية الثانية.
+Translation:",القانون الفرنسي اتغير. نشاطه السياسي بدأ من وهو عنده 15 لما انضم للمقاومة الفرنسية أيام الحرب العالمية التانية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+161,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تم عمل ذلك للتأكد من أن الصورة تغطي الشاشة بأكملها. هذا يُسمى بالتجزئة العالية.
+Translation:",دا اتعمل عشان يتاكدوا أن الصورة بتغطي الشاشة كلها. ودا بيسموه بالتجزئة العالية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+162,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+القهوة هي إحدى أكثر السلع المتداولة في العالم، وقد تعثر على أنواع كثيرة في منطقتك الأم.
+Translation:",القهوة واحدة من السلع اللي بيستعملها ناس كتير في الدنيا دي، وممكن تلاقي ليها أنواع كثير في بلدك.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+163,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+في هذه الحالة، ساعد استحضار النماذج السابقة للسلوك الريادي والنجاحات الناتجة الناس على استيعاب التغيّرات الجديدة واتجاه الكنيسة المحليّة الجديد.
+Translation:",في الحالة دى، لو افتكرت الأمثلة السابقة للعمل الريادي والنجاحات اللي نتجت عنه ، ده ساعد الناس على الانفتاح على التغييرات الجديدة والتوجه الجديد للكنيسة المحلية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+164,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+لا يوجد أيضاً أي شرطٍ للحصول على رقمٍ محلي من المجتمع الذي تعيش فيه؛ يمكنك الحصول على اتصال إنترنت عبر الأقمار الصناعية في براري تشيكن في ألاسكا واختيار رقم يَدّعِي أنك في ولاية أريزونا المشمسة.
+Translation:",مش شرط يكون عندك رقم محلي في المجتمع اللى بتعيش فيه. ممكن تعمل اتصال بالإنترنت عن طريق الأقمار الصناعية  في براري تشيكن ، ألاسكا، وتختار رقم يبين أنك في أريزونا المشمسة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+165,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+قد يكون استخدام تطبيقات نظام التموضع العالمي (جي بي إس) على هاتفك الذكي أسهل الطرق وأكثرها راحةً للتنقل في بلدٍ غير بلدك.
+Translation:",استعمال تطبيقات نظام جي بي إس على هاتفك الذكي ممكن يوفرلك طريقة سهلة ومريحة عشان التنقل في بلد غير بلدك.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+166,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يرجع السبب الأساسي لهذه الظاهرة إلى نتيجة الأحلام الصافية التي تزيد من طول المدة الزمنية التي تكون بين حالات حركة العين السريعة.
+Translation:",السبب الأساسي للظاهرة دي هو الأحلام الصافية اللي بتزود من طول المدة الزمنية اللي بتكون بين حالات حركة العين السريعة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+167,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ونفى مقدم البرنامج، الذي اعتُقل في مكان الحادث، الهجوم وادعى انه استخدم القطب لحماية نفسه من الزجاجات التي ألقيت في وجهه بواسطة ثلاثين شخصاً.
+Translation:",مقدم البرنامج، اللي اعتقلوه في مكان الحادث، نفى الهجوم و قال أنه استخدم القطب عشان يحمي نفسه من الزجاجات اللي رماها ما يصل إلى تلاتين شخص.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+168,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+في هذه الأيام، لا يتم حجز تذاكر السّفر الجوي مباشرةً عبر شركة الطّيران إلّا نادراً من دون البحث عن الأسعار ومقارنتها أولاً.
+Translation:",في أيامنا  دي، نادرا ما بتحجز رحلات جوية مباشرة مع شركة الطيران  من غير ما تدور على أسعار وتقارنها الأول.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+169,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+مع ذلك، ففي الوقت الراهن هناك فنانون متمكنون للرسم على الجدران، كما أن هناك فعاليات للكتابة على الجدران وكذلك الجدران القانونية. وفي هذا السياق غالبا ما تشبه لوحات الكتابة على الجدران أعمال فنية أكثر مما تشبه علامات غير مفهومة.
+Translation:","رغم كده، دلوقتي فيه فنانين متمكنين فى الرسم على الجدران، وفيه كمان فعاليات عشان الكتابة على الجدران وكمان الجدران ""القانونية"" . وفي السياق ده في الغالب لوحات الكتابة على الجدران بتشبه أعمال فنية أكثر ما تشبه علامات غير مفهومة.",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+170,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تُقدم بعد ذلك قائمة بالمستضيفين المتوفيين سواء مطبوعةً و/أو عبر الإنترنت، أحياناً تشمل مراجع وتقييمات من مسافرين آخرين.
+Translation:",بعد كده بتتقدم قائمة فيها المستضيفين اللي متاحين ودي بتكون مطبوعة و/أو عبر الإنترنت، وفي بعض الأوقات بيكون فيها مراجع وتقييمات من مسافرين كانوا في السابق.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+171,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+بعد مرور مئات الساعات من العمل، يحترق الفتيل الموجود في المصباح في نهاية المطاف ولا يعمل المصباح الكهربائي بعد ذلك.
+Translation:",بعد ما عدا أكتر من مية ساعة شغل، اتحرق الفتيل اللي في اللمبة في الآخر، واللمبة الكهربية مش بتشتغل بعد كده.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+172,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+الرحلة إلى ممر Sea to Sky أساسيّة لمن يستمتعون بالأنشطة الخارجية.
+Translation:",الناس إللي بتحب تستمتع بالهواء الطلق لازم يمروا بسي تو سكاي.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+173,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تحرّكت المظاهرة من وايتهول في حوالي السّاعة 11:29، مروراً بميدان ترافالغار، على طول الستراند، متجاوزةً بألدويتش وأعلى كينغسواي باتجاه هولبورن حيث كان حزبُ المحافظين يَعقد منتدى الرّبيع في فندق غرف غراند كونوت.
+Translation:",المظاهرة مشيت من وايتهول حوالي الساعة 11:29، وبعد كده مرت بميدان ترافالغار على طول الستراند، وعدت بألدويتش وأعلى كينغسواي في اتجاه هولبورن وهناك كان حزب المحافظين بيعمل منتدى الربيع في فندق غرف جراند كونوت.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+174,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+إن الأطفال المصابين باضطراب نقص الانتباه يواجهون صعوبةً في التركيز على أشياءٍ مثل الواجبات المدرسية، لكن يمكنهم التركيز على الأشياء التي يستمتعون القيام بها مثل اللعب أو مشاهدة الرسوم المتحركة المفضلة لديهم أو كتابة الجمل من دون علامات ترقيم.
+Translation:",العيال اللى بيعانوا من اضطراب نقص الانتباه بيلاقوا صعوبة  في التركيز على حاجات زى العمل المدرسي ، بس ممكن يركزوا على الحاجات اللي بيستمتعوا بيها زى اللعب أوالفرجة على الرسوم المتحركة المفضلة عندهم أو كتابة جمل من غير علامات ترقيم.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+175,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+قام بقيادة الجزء السوفيتي من مهمة ""أبولو سويوز"" التي كانت علامة على انتهاء سباق الفضاء، وذلك بعد عشر سنوات.
+Translation:","قاد الجزء السوفيتي من مهمة ""أبولو سويوز"" اللي كانت علامة أنه سباق الفضاء انتهى بعد عشر سنوات.",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+176,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تبلغ حاليًا سرعة ريح إعصار ""فريد"" 105 أميال في الساعة (165 كم/ساعة) ويتجه نحو الشمال الغربي.
+Translation:",سرعة فريد دلوقتي حوالي ١٠٥ميل فى الساعة ( ١٦٥ كم / الساعة) وبيتجه للشمال الغربي.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+177,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+جري المسافات المتوسطة رياضة رخيصة نسبيًا؛ لكن توجد العديد من المفاهيم الخاطئة التي تخص بعض المعدات المطلوبة للمشاركة فيه.
+Translation:",جري المسافات المتوسطة رياضة رخيصة إلى حد ما؛ لكن فيه كتير من المفاهيم الخاطئة اللي تخص بعض المعدات المطلوبة عشان يشارك فيها.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+178,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+اللغة السنسكريتية هي لغةٌ قديمةٌ ويمكن مقارنتها باللغة اللاتينية المستخدمة في أوروبا.
+Translation:",اللغة السنسكريتية دي لغةٌ قديمةٌ وممكن تقارنها باللغة اللاتينية المستعملة في أوروبا.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+179,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تستخدم بعض آلات تصوير الأفلام متوسطة الحجم تنسيقاً 6 × 6 سنتيمتراً وبشكل أكثر دقة أدق 56 × 56 ميلمتراً للنسخ السلبية.
+Translation:",بعض آلات تصوير الأفلام اللي بتكون متوسطة الحجم وبتستعمل تنسيق 6 × 6 سنتيمتر وبطريقة دقيقة 56 × 56 ميلمتر سالب.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+180,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تتطلب تأشيرات الطلاب عموماً متطلبات وإجراءات تقديم مختلفة عن تأشيرات السياحة أو العمل العادية.
+Translation:",تختلف طلبات تأشيرات الطلبة عموما في خطوات التقديم عن تأشيرات السياحة أو تأشيرات العمل العادية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+181,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+غالباً ما يستشهد المقيمون من مناطق أخرى بالودِّ الأسري كسبب أساسي للانتقال إلى هناك، وغالباً ما يجد الزوار سهولة في الاستمتاع بالمدينة مع الأطفال في المكان.
+Translation:",اللي عايشين في مناطق تانية غالبًا بيبقى عندهم سبب زي الود الأسري كسبب أساسي عشان ينتقلوا لهناك، وفي الغالب بيجد الزوار سهولة إنهم يتمتعوا بالمديتة ومعاهم الاطفال.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+182,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+كما يقدم كل برنامج توصيات عن كتب يجب على الأطفال أن يبحثوا عنها عندما يتوجه كل منهم إلى المكتبة.
+Translation:",كل برنامج  بيقدم توصيات عن كتب لازم العيال تدورعليها لما يروحوا مكتبتهم.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+183,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+كما أعرب الدكتور لي عن قلقه إزاء التقارير التي تفيد بأن الأطفال في تركيا قد أصيبوا الآن بفيروس إنفلونزا الطيور (A(H5N1 دون أن يمرضوا.
+Translation:",الدكتور لي قلقان بسبب التقارير اللي بتقول أن الأطفال في تركيا اتصابوا دلوقتي بإنفلونزا الطيور (A(H5N1 لكن ما عيوش.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+184,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+أفاد طالب سابق إنه ""كان يستخدم اللغة الدارجة في الفصل، وكان يدرس مهارات المواعدة في الملاحظات، وكان يعامل الطلاب كصديق"".
+Translation:","قال طالب سابق إنه كان يستعمل اللغة العامية في الفصل، وكان بيدرس مهارات المواعدة في الملاحظات، وكان يعامل الطلاب على أنهم أصدقائه.""",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+185,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وكان قاد هذا الأسطول هو أولاف تريغفاسون، وهو نرويجي يطمح لاستعادة بلاده من السيطرة الدنماركية.
+Translation:",قائد الاسطول ده هو أولاف تريغفاسون، وهو نرويجي عاوز يرجع بلاده من السيطرة الدنماركية.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+186,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وعلى الرغم من ذلك، فإنها معضلة من الصعب حلها وستستغرق سنين طوال قبل أن نشهد بناء مفاعلات اندماج ذات نفع.
+Translation:",رغم كده، فهي مشكلة صعب تتحل وهتاخد سنين طويلة قبل ما نشوف بناء مفاعلات اندماج ليها فايدة.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+187,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تجمع رياضة الأودية بين عناصر من السباحة والتسلق والقفز - ولكنها تتطلب القليل نسبياً من التدريب أو الشكل البدني للبدء (مقارنة بتسلق الصخور أو الغوص تحت الماء أو التزلج على جبال الألب، على سبيل المثال).
+Translation:",رياضة الأودية بتجمع بين السباحة والتسلق والقفز، بس بتحتاج تدريب ولو قليل نسبيًا وحالة جسمانية كويسة (لو قارناها مثلاً بتسلق الصخور أو الغوص تحت الميه أو التزلج على جبال الألب).,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+188,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+فاز حاكم ولاية ماساتشوستس السابق ميت رومني في الانتخابات التمهيدية الرئاسية للحزب الجمهوري في فلوريدا يوم الثلاثاء بأكثر من 46 في المائة من الأصوات.
+Translation:",حاكم ولاية ماساتشوستس الي فات مت رومني فاز فى الانتخابات التمهيدية  الرئاسية للحزب الجمهوري في فلوريدا يوم الثلاث، بأكثر من ٤٦٪ من الأصوات.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+189,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+الهانجول هي الأبجدية الوحيدة التي اخترعت عن قصد في الاستخدام اليومي الشعبي عام 1444 في عهد الملك سيجونج (1418 - 1450).
+Translation:",الهانجول هي الأبجدية الوحيدة التي اخترعوها متعمدين في الاستخدام اليومي الشعبي عام 1444 في عهد الملك سيجونج (1418 - 1450).,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+190,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تُملأ عموماً مساحة المناطق الأكثر شعبية، مثل برايت إنجل كامب غراوند المجاورة لـفانطوم رانتش، بالطلبات الواردة في التاريخ الأول، والتي يتم فتحها للحجز.
+Translation:",تملأ في العموم مساحة المناطق الأكثر شعبية، زي برايت إنجل كامب غراوند اللي جنب فانطوم رانتش، بالطلبات اللي جاية في التاريخ الأول، والتي يتم فتحها للحجز.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+191,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+عندما يكون جميع الأفراد في فئة سكانية متطابقين فيما يتعلق بسمة ظاهرية معينة، فيطلق على هؤلاء الأفراد مسمى ""أحاديو الشكل"".
+Translation:","لما يكون جميع الأفراد في فئة سكانية متشابهين حوالين سمة ظاهرية معينة، الأفراد دول بنسميهم ""أحاديو الشكل"".",FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+192,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+تم تركيب شعاعين من الضوء حتى يتم توجيههما نحو السماء أثناء الليل.
+Translation:",شعاعين من الضوء اتركبوا عشان يتوجهوا نحو السماء خلال فترة الليل.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+193,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+كان الزوجان قد تزوجا في تكساس قبل عام وجاءا إلى بافالو للاحتفال مع الأصدقاء والأقارب.
+Translation:",الزوجين كانوا اتجوزوا في تكساس قبل سنة وجم إلى بافالو عشان الاحتفال مع الأصدقاء والأقارب.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+194,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+يطلق على اللوحات الجدارية أو الخربشات غير المرغوبة مصطلح الجرافيتي.
+Translation:",اللوحات الجدارية أو الخربشات غير المرغوبة اسمها الجرافيتي.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+195,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+اقترح بيتمان أن الأحوال لن تتحسن حتى وقتٍ ما في الأسبوع القادم.
+Translation:",بيتمان قال أن الأحوال مش هتتحسن حتى وقت معين في الأسبوع الجاي.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+196,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+وأعرب وزير الصحة عن مخاوفه بشأن صحة الأفراد الذين يقومون باستغلال الشرعية المؤقّتة للمواد المتعلقة، والإدانات المتعلقة بالمخدرات الصادرة منذ أن دخلت التغييرات غير الدستورية قيد التنفيذ.
+Translation:",وزير الصحة قال إنه قلقان على صحة الأفراد اللي بيستغلوا الشرعية المؤقتة بتاعة المواد المتعلقة، والإدانات المتعلقة بالمخدرات من أول ما دخلت التغييرات غير الدستورية التنفيذ.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+197,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+ثُمّ تغلبت ماروشيدور على كابولتشر في النهائي التمهيدي.
+Translation:",بعد كده فاز ماروتشيدور على كابولتشر في الجولة الأخيرة,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+198,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+العضو الرئيسي للجهاز الدوري هو القلب الذي يضخ الدم.
+Translation:",العضو الأساسي في الجهاز الدوري هو القلب اللي بيضخ الدم.,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic
+199,"Translate from Modern Standard Arabic into Egyptian Arabic. Output only the translation, do NOT output anything else before nor after it.
+في حال كنت مسافرًا ومصطحبا جهاز كمبيوتر محمول أو جهاز لوحي رفقتك، فقم بتخزين نسخة إما في ذاكرته أو في قرصه (يمكن الوصول إليها بدون الإنترنت).
+Translation:",لو كنت مسافر ومعاك كمبيوتر محمول أو جهاز لوحي، فخزن نسخة في ذاكرته أو قرصه (ممكن  توصلها بدون الإنترنت).,FLORES-200,Egyptian Arabic,Modern Standard Arabic,Egyptian Arabic

@@ -9,10 +9,8 @@ confusion, lowest ADI2, and lowest chrF++ MT samples).
 """
 
 import argparse
-import glob
-import os
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, List, Optional, Sequence, Tuple, Union
 
 import matplotlib
 
@@ -21,23 +19,51 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-# Canonical display names & ordering for controlled ablation variants
+# Canonical display names & ordering for controlled ablation + off-the-shelf model sweep
 DEFAULT_VARIANT_ORDER = [
     "llama",
+    "llama_prompt",
     "nilechat",
     "nilechat_prompt",
     "nilechat_lora",
     "nilechat_lora_prompt",
+    "qwen25-3b",
+    "qwen25-3b_prompt",
+    "qwen3-8b",
+    "qwen3-8b_prompt",
+    "gemma2-9b",
+    "gemma2-9b_prompt",
+    "fanar",
+    "fanar_prompt",
+    "fanar-base",
+    "fanar-base_prompt",
+    "karnak",
+    "karnak_prompt",
     "tiny-test",
+    "tiny-test_prompt",
 ]
 
 VARIANT_LABELS = {
-    "llama": "Baseline: Llama-3.1-8B",
-    "nilechat": "Var 1: NileChat-3B (Zero-Shot)",
-    "nilechat_prompt": "Var 2: NileChat-3B + EGY Prompt",
-    "nilechat_lora": "Var 3: NileChat-3B + LoRA",
-    "nilechat_lora_prompt": "Var 4: NileChat-3B + LoRA + Prompt",
-    "tiny-test": "Smoke Test: tiny-random-Qwen2",
+    "llama": "Llama-3.1-8B (ZS)",
+    "llama_prompt": "Llama-3.1-8B + EGY Prompt",
+    "nilechat": "NileChat-3B (ZS)",
+    "nilechat_prompt": "NileChat-3B + EGY Prompt",
+    "nilechat_lora": "NileChat-3B + LoRA",
+    "nilechat_lora_prompt": "NileChat-3B + LoRA + Prompt",
+    "qwen25-3b": "Qwen2.5-3B (ZS, Control)",
+    "qwen25-3b_prompt": "Qwen2.5-3B + EGY Prompt",
+    "qwen3-8b": "Qwen3-8B (ZS)",
+    "qwen3-8b_prompt": "Qwen3-8B + EGY Prompt",
+    "gemma2-9b": "Gemma-2-9B-IT (ZS)",
+    "gemma2-9b_prompt": "Gemma-2-9B-IT + EGY Prompt",
+    "fanar": "Fanar-1-9B-IT (ZS)",
+    "fanar_prompt": "Fanar-1-9B-IT + EGY Prompt",
+    "fanar-base": "Fanar-1-9B-Base (ZS)",
+    "fanar-base_prompt": "Fanar-1-9B-Base + EGY Prompt",
+    "karnak": "Karnak-6B-v1.0 (ZS)",
+    "karnak_prompt": "Karnak-6B-v1.0 + EGY Prompt",
+    "tiny-test": "Smoke Test: tiny-Qwen2 (ZS)",
+    "tiny-test_prompt": "Smoke Test: tiny-Qwen2 + Prompt",
 }
 
 KNOWN_TASKS = ("monolingual", "crosslingual", "mt")
@@ -68,22 +94,34 @@ def parse_metric_filename(filename: str) -> Tuple[str, str, str]:
     return prefix, genre, dialect
 
 
+def _normalize_results_dirs(
+    results_dir: Union[Path, Sequence[Path]],
+) -> List[Path]:
+    if isinstance(results_dir, (str, Path)):
+        return [Path(results_dir)]
+    return [Path(p) for p in results_dir]
+
+
 def discover_result_files(
-    results_dir: Path,
+    results_dir: Union[Path, Sequence[Path]],
     suffix: str,
     allowed_runs: Optional[List[str]] = None,
 ) -> List[Tuple[str, str, Path]]:
-    """Find ONLY our project's evaluation CSVs matching `<run>_<task>/*_<suffix>.csv`."""
+    """Find ONLY our project's evaluation CSVs matching `<run>_<task>/*_<suffix>.csv`.
+
+    Supports one or more results directories; earlier directories take precedence if the
+    same `(run_name, task, filename)` appears in multiple roots.
+    """
     found: List[Tuple[str, str, Path]] = []
-    if not results_dir.exists():
-        return found
+    search_roots: List[Path] = []
+    for base in _normalize_results_dirs(results_dir):
+        if not base.exists():
+            continue
+        search_roots.append(base)
+        if (base / "llm_outputs").is_dir():
+            search_roots.append(base / "llm_outputs")
 
-    # Support both `<results_dir>/<run>_<task>/*.csv` and `<results_dir>/llm_outputs/<run>_<task>/*.csv`
-    search_roots = [results_dir]
-    if (results_dir / "llm_outputs").is_dir():
-        search_roots.append(results_dir / "llm_outputs")
-
-    seen_paths = set()
+    seen_keys = set()
     for root in search_roots:
         for folder in sorted(root.iterdir()):
             if not folder.is_dir():
@@ -95,9 +133,9 @@ def discover_result_files(
             if allowed_runs and run_name not in allowed_runs:
                 continue
             for csv_path in sorted(folder.glob(f"*_{suffix}.csv")):
-                resolved = csv_path.resolve()
-                if resolved not in seen_paths:
-                    seen_paths.add(resolved)
+                dedup_key = (run_name, task, csv_path.name)
+                if dedup_key not in seen_keys:
+                    seen_keys.add(dedup_key)
                     found.append((run_name, task, csv_path))
     return found
 
@@ -108,7 +146,7 @@ def sort_runs(runs: List[str]) -> List[str]:
 
 
 def load_all_metrics(
-    results_dir: Path, allowed_runs: Optional[List[str]] = None
+    results_dir: Union[Path, Sequence[Path]], allowed_runs: Optional[List[str]] = None
 ) -> pd.DataFrame:
     entries = discover_result_files(results_dir, suffix="metrics", allowed_runs=allowed_runs)
     if not entries:
@@ -208,6 +246,46 @@ def build_variant_summary(metrics_df: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(summary_rows)
 
 
+def build_prompt_lift_summary(summary_df: pd.DataFrame) -> pd.DataFrame:
+    """Compare `<model>_prompt` vs. `<model>` (zero-shot) deltas for every paired model."""
+    by_run = {row["run_name"]: row for _, row in summary_df.iterrows()}
+    metric_cols = (
+        "mono_adi2",
+        "mono_aldi",
+        "mono_nadi",
+        "xling_adi2",
+        "xling_lid_acc",
+        "mt_avg_chrfpp",
+        "mt_to_egy_adi2",
+    )
+    rows = []
+    for run_name in sort_runs(list(by_run.keys())):
+        if run_name.endswith("_prompt"):
+            continue
+        prompt_run = f"{run_name}_prompt"
+        if prompt_run not in by_run:
+            continue
+        zs = by_run[run_name]
+        pr = by_run[prompt_run]
+        rec: Dict[str, object] = {
+            "model": run_name,
+            "zs_label": zs["variant"],
+            "prompt_label": pr["variant"],
+        }
+        for col in metric_cols:
+            zs_val = zs.get(col, np.nan)
+            pr_val = pr.get(col, np.nan)
+            rec[f"zs_{col}"] = zs_val
+            rec[f"prompt_{col}"] = pr_val
+            rec[f"delta_{col}"] = (
+                float(pr_val) - float(zs_val)
+                if (pd.notna(zs_val) and pd.notna(pr_val))
+                else np.nan
+            )
+        rows.append(rec)
+    return pd.DataFrame(rows)
+
+
 def _fmt(val: object, digits: int = 3) -> str:
     if val is None or (isinstance(val, float) and np.isnan(val)):
         return "--"
@@ -290,7 +368,9 @@ def generate_charts(metrics_df: pd.DataFrame, summary_df: pd.DataFrame, out_dir:
     # Chart 1: Monolingual & Cross-lingual ADI2 / ALDi / NADI across variants
     mono_cols = [c for c in ("mono_aldi", "mono_nadi", "mono_adi2", "xling_aldi", "xling_nadi", "xling_adi2") if c in summary_df.columns]
     if mono_cols and not summary_df[mono_cols].isna().all().all():
-        fig, axes = plt.subplots(1, 2, figsize=(12.5, 4.8), sharey=True)
+        n_var = len(summary_df)
+        fig_w = max(12.5, 1.35 * n_var + 4.0)
+        fig, axes = plt.subplots(1, 2, figsize=(fig_w, 5.2), sharey=True)
         variants = summary_df["variant"].tolist()
         x = np.arange(len(variants))
         width = 0.25
@@ -308,7 +388,7 @@ def generate_charts(metrics_df: pd.DataFrame, summary_df: pd.DataFrame, out_dir:
             ax.bar(x + width, adi2_v, width, label="ADI2 (Joint Score)", color="#C44E52")
             ax.set_title(title, fontweight="bold")
             ax.set_xticks(x)
-            ax.set_xticklabels(variants, rotation=20, ha="right", fontsize=8.5)
+            ax.set_xticklabels(variants, rotation=28 if n_var > 6 else 20, ha="right", fontsize=8.0 if n_var > 8 else 8.5)
             ax.set_ylim(0, 1.05)
             ax.grid(axis="y", linestyle="--", alpha=0.35)
 
@@ -325,7 +405,9 @@ def generate_charts(metrics_df: pd.DataFrame, summary_df: pd.DataFrame, out_dir:
     mt_dirs = ["egy-eng", "egy-msa", "eng-egy", "msa-egy"]
     mt_cols = [f"mt_{d}_chrfpp" for d in mt_dirs if f"mt_{d}_chrfpp" in summary_df.columns]
     if mt_cols and not summary_df[mt_cols].isna().all().all():
-        fig, ax = plt.subplots(figsize=(9.5, 4.6))
+        n_var = len(summary_df)
+        fig_w = max(9.5, 0.95 * n_var + 3.5)
+        fig, ax = plt.subplots(figsize=(fig_w, 5.0))
         plot_df = summary_df.set_index("variant")[mt_cols].rename(
             columns={f"mt_{d}_chrfpp": d for d in mt_dirs}
         )
@@ -335,7 +417,7 @@ def generate_charts(metrics_df: pd.DataFrame, summary_df: pd.DataFrame, out_dir:
         ax.set_xlabel("")
         ax.set_ylim(0, 1.05)
         ax.grid(axis="y", linestyle="--", alpha=0.35)
-        plt.xticks(rotation=18, ha="right")
+        plt.xticks(rotation=28 if n_var > 6 else 18, ha="right", fontsize=8.0 if n_var > 8 else 9.0)
         plt.tight_layout()
         p2 = out_dir / "fig_mt_chrf_comparison.png"
         fig.savefig(p2, dpi=200, bbox_inches="tight")
@@ -368,7 +450,7 @@ def generate_charts(metrics_df: pd.DataFrame, summary_df: pd.DataFrame, out_dir:
 
 
 def run_qualitative_error_analysis(
-    results_dir: Path,
+    results_dir: Union[Path, Sequence[Path]],
     out_dir: Path,
     allowed_runs: Optional[List[str]] = None,
     top_k: int = 15,
@@ -512,47 +594,55 @@ def main() -> None:
     )
     parser.add_argument(
         "--results-dir",
+        nargs="+",
         type=str,
-        default="results",
-        help="Directory containing `<run>_<task>/*_metrics.csv` and `*_samples.csv` folders",
+        default=["results"],
+        help="One or more directories containing `<run>_<task>/*_metrics.csv` and `*_samples.csv` folders",
     )
     parser.add_argument(
         "--out-dir",
         type=str,
         default=None,
-        help="Output directory for CSV/LaTeX tables, figures, and error analysis (default: <results-dir>/analysis)",
+        help="Output directory for CSV/LaTeX tables, figures, and error analysis (default: <last-results-dir>/analysis)",
     )
     parser.add_argument(
         "--runs",
         nargs="+",
         default=None,
-        help="Optional whitelist of run names to include (e.g. llama nilechat nilechat_prompt nilechat_lora)",
+        help="Optional whitelist of run names to include (e.g. llama llama_prompt nilechat qwen3-8b)",
     )
     parser.add_argument("--top-k", type=int, default=15, help="Number of error examples per category")
     args = parser.parse_args()
 
-    results_dir = Path(args.results_dir)
-    out_dir = Path(args.out_dir) if args.out_dir else (results_dir / "analysis")
+    results_dirs = [Path(p) for p in args.results_dir]
+    out_dir = Path(args.out_dir) if args.out_dir else (results_dirs[-1] / "analysis")
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    metrics_df = load_all_metrics(results_dir, allowed_runs=args.runs)
+    metrics_df = load_all_metrics(results_dirs, allowed_runs=args.runs)
     metrics_df.to_csv(out_dir / "all_metrics_raw.csv", index=False)
 
     summary_df = build_variant_summary(metrics_df)
     summary_df.to_csv(out_dir / "variant_summary.csv", index=False)
+
+    prompt_lift_df = build_prompt_lift_summary(summary_df)
+    lift_path = out_dir / "prompt_lift_summary.csv"
+    if not prompt_lift_df.empty:
+        prompt_lift_df.to_csv(lift_path, index=False)
 
     tex_path = out_dir / "tables.tex"
     export_latex_tables(summary_df, tex_path)
 
     charts = generate_charts(metrics_df, summary_df, out_dir)
     err_exports = run_qualitative_error_analysis(
-        results_dir=results_dir, out_dir=out_dir, allowed_runs=args.runs, top_k=args.top_k
+        results_dir=results_dirs, out_dir=out_dir, allowed_runs=args.runs, top_k=args.top_k
     )
 
     print("=" * 72)
     print(f"[OK] Loaded {len(metrics_df)} metric rows across {summary_df['run_name'].nunique()} variant(s).")
     print(f"[OK] Raw metrics CSV    : {out_dir / 'all_metrics_raw.csv'}")
     print(f"[OK] Variant summary CSV: {out_dir / 'variant_summary.csv'}")
+    if not prompt_lift_df.empty:
+        print(f"[OK] Prompt lift CSV    : {lift_path}")
     print(f"[OK] LaTeX tables       : {tex_path}")
     for c in charts:
         print(f"[OK] Chart              : {c}")
@@ -561,6 +651,9 @@ def main() -> None:
     print("=" * 72)
     print("\nVariant Summary Preview:")
     print(summary_df.to_string(index=False))
+    if not prompt_lift_df.empty:
+        print("\nZero-Shot vs. Egyptian Prompt Lift Preview:")
+        print(prompt_lift_df.to_string(index=False))
 
 
 if __name__ == "__main__":

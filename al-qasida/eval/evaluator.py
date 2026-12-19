@@ -16,6 +16,7 @@ import json
 import os
 import pickle as pkl
 import random
+import re
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -58,6 +59,12 @@ SUPPORTED_MODELS = [
     "llama",
     "llama-base",
     "nilechat",
+    "qwen25-3b",
+    "qwen3-8b",
+    "gemma2-9b",
+    "fanar",
+    "fanar-base",
+    "karnak",
     "tiny-test",
 ]
 MOD2HF_NAME = {
@@ -67,9 +74,28 @@ MOD2HF_NAME = {
     "llama": "meta-llama/Meta-Llama-3.1-8B-Instruct",
     "llama-base": "meta-llama/Meta-Llama-3.1-8B",
     "nilechat": "UBC-NLP/NileChat-3B",
+    "qwen25-3b": "Qwen/Qwen2.5-3B-Instruct",
+    "qwen3-8b": "Qwen/Qwen3-8B",
+    "gemma2-9b": "google/gemma-2-9b-it",
+    "fanar": "QCRI/Fanar-1-9B-Instruct",
+    "fanar-base": "QCRI/Fanar-1-9B",
+    "karnak": "Applied-Innovation-Center/Karnak-6B-v1.0",
     "tiny-test": "trl-internal-testing/tiny-Qwen2ForCausalLM-2.5",
     "aldi": "AMR-KELEG/Sentence-ALDi",
     "nadi": "AMR-KELEG/NADI2024-baseline",
+}
+BASE_MODELS = {"llama-base", "fanar-base"}
+CHAT_MODELS = {
+    "llama",
+    "nilechat",
+    "silma",
+    "acegpt",
+    "qwen25-3b",
+    "qwen3-8b",
+    "gemma2-9b",
+    "fanar",
+    "karnak",
+    "tiny-test",
 }
 TASK2ABBREV = {
     "monolingual": "mono",
@@ -320,7 +346,7 @@ class BaseEvaluator:
             return self.load_non_pipeline()
         if load_type in ["silma", "acegpt", "tiny-test"]:
             return self.load_ungated_pipeline(llm_type)
-        if load_type.startswith("llama") or load_type == "nilechat":
+        if load_type in SUPPORTED_MODELS:
             return self.load_gated_pipeline()
         raise NotImplementedError(
             f"{llm_type} not in {SUPPORTED_MODELS} & no config specified"
@@ -333,7 +359,7 @@ class BaseEvaluator:
 
         if run_type == "jais":
             return self.run_non_pipeline
-        if run_type in ["silma", "acegpt", "llama", "llama-base", "nilechat", "tiny-test"]:
+        if run_type in SUPPORTED_MODELS:
             return self.run_hf_pipeline
         raise NotImplementedError(
             f"{llm_type} not in {SUPPORTED_MODELS} & no config specified"
@@ -505,16 +531,14 @@ class BaseEvaluator:
 
         model.eval()
 
-        pipe_kwargs: Dict[str, Any] = {
-            "model": model,
-            "tokenizer": tokenizer,
-            "batch_size": self.batch_size,
-        }
-        if self.use_cpu:
-            pipe_kwargs["device"] = -1
+        # Sanitize generation_config for deterministic greedy decoding across transformers 4.x/5.x
+        if getattr(model, "generation_config", None) is not None:
+            model.generation_config.do_sample = False
+            for _attr in ("temperature", "top_p", "top_k"):
+                if hasattr(model.generation_config, _attr):
+                    setattr(model.generation_config, _attr, None)
 
-        pipe = pipeline("text-generation", **pipe_kwargs)
-        return pipe, tokenizer
+        return model, tokenizer
 
     def load_non_pipeline(self):
         print("Loading non-pipeline model...", flush=True)
@@ -559,35 +583,52 @@ class BaseEvaluator:
             return []
         bs = batch_size or self.batch_size
         is_chat_input = isinstance(prompts[0], list)
-        batch_points = list(range(0, len(prompts), bs))
+
+        if is_chat_input:
+            rendered_prompts = [
+                render_chat_prompt(self.llm_tokenizer, p, disable_thinking=True)
+                for p in prompts
+            ]
+            # apply_chat_template already emits BOS/special tokens where required
+            add_special_tokens = False
+        else:
+            rendered_prompts = [str(p) for p in prompts]
+            add_special_tokens = True
+
+        batch_points = list(range(0, len(rendered_prompts), bs))
         outs: List[str] = []
 
         pad_id = (
-            self.llm.tokenizer.pad_token_id
-            if self.llm.tokenizer.pad_token_id is not None
-            else self.llm.tokenizer.eos_token_id
+            self.llm_tokenizer.pad_token_id
+            if self.llm_tokenizer.pad_token_id is not None
+            else self.llm_tokenizer.eos_token_id
         )
 
-        # Avoid sampling warnings when greedy decoding (do_sample=False)
-        gen_kwargs: Dict[str, Any] = {
-            "return_full_text": False,
-            "max_new_tokens": self.max_new_tokens,
-            "pad_token_id": pad_id,
-            "do_sample": False,
-        }
-
         for batch_point in tqdm(batch_points):
-            batch_prompts = prompts[batch_point : batch_point + bs]
-            with torch.inference_mode():
-                raw_outputs = self.llm(batch_prompts, **gen_kwargs)
+            batch_texts = rendered_prompts[batch_point : batch_point + bs]
+            encoded = self.llm_tokenizer(
+                batch_texts,
+                return_tensors="pt",
+                padding=True,
+                add_special_tokens=add_special_tokens,
+            )
+            encoded.pop("token_type_ids", None)
+            encoded = {k: v.to(self.device) for k, v in encoded.items()}
+            input_len = encoded["input_ids"].shape[1]
 
-            for item in raw_outputs:
-                gen = item[0]["generated_text"] if isinstance(item, list) else item["generated_text"]
-                if isinstance(gen, list):
-                    # Chat pipeline returning full conversation list
-                    outs.append(str(gen[-1].get("content", "")))
-                else:
-                    outs.append(str(gen))
+            with torch.inference_mode():
+                generated = self.llm.generate(
+                    **encoded,
+                    max_new_tokens=self.max_new_tokens,
+                    pad_token_id=pad_id,
+                    do_sample=False,
+                )
+
+            new_tokens = generated[:, input_len:]
+            decoded = self.llm_tokenizer.batch_decode(
+                new_tokens, skip_special_tokens=True
+            )
+            outs.extend(strip_thinking_blocks(text) for text in decoded)
         return outs
 
     def adi2_eval(self, prompts):
@@ -668,6 +709,12 @@ class MTEvaluator(BaseEvaluator):
         target_lang = "eng" if dialect == "eng" else "ara"
         return dialect, target_lang
 
+    def set_mt_direction(self, mt_direction: str) -> None:
+        self.mt_direction = mt_direction
+        self.dialect, self.target_lang = self.retrieve_dialect_lang_from_direction(
+            mt_direction
+        )
+
     def __call__(self, prompts, refs):
         mean_score_dict, hyps = self.adi2_eval(prompts)
         mean_score_dict.update(spbleu_corpus_score(labels=refs, generations=hyps))
@@ -689,16 +736,84 @@ class LingualEvaluator(BaseEvaluator):
         return self.adi2_eval(prompts)
 
 
+def _fold_system_into_first_user(
+    messages: List[Dict[str, str]],
+) -> List[Dict[str, str]]:
+    """Fold leading system message(s) into the first user turn for templates that disallow role='system' (e.g. Gemma 2)."""
+    system_parts: List[str] = []
+    rest: List[Dict[str, str]] = []
+    for msg in messages:
+        if msg.get("role") == "system":
+            content = str(msg.get("content", "")).strip()
+            if content:
+                system_parts.append(content)
+        else:
+            rest.append(dict(msg))
+
+    if not system_parts:
+        return rest
+
+    system_block = "\n\n".join(system_parts)
+    for msg in rest:
+        if msg.get("role") == "user":
+            user_text = str(msg.get("content", "")).strip()
+            msg["content"] = f"{system_block}\n\n{user_text}" if user_text else system_block
+            return rest
+    return [{"role": "user", "content": system_block}] + rest
+
+
+def render_chat_prompt(
+    tokenizer: Any,
+    messages: List[Dict[str, str]],
+    disable_thinking: bool = True,
+) -> str:
+    """Render chat messages with model-specific template safeguards (Qwen3 non-thinking, Gemma-2 system-role fallback)."""
+    chat_template = getattr(tokenizer, "chat_template", None) or ""
+    template_kwargs: Dict[str, Any] = {
+        "tokenize": False,
+        "add_generation_prompt": True,
+    }
+    if disable_thinking and isinstance(chat_template, str) and "enable_thinking" in chat_template:
+        template_kwargs["enable_thinking"] = False
+
+    def _apply(msgs: List[Dict[str, str]]) -> str:
+        try:
+            return tokenizer.apply_chat_template(msgs, **template_kwargs)
+        except TypeError:
+            if "enable_thinking" in template_kwargs:
+                fallback_kw = {k: v for k, v in template_kwargs.items() if k != "enable_thinking"}
+                return tokenizer.apply_chat_template(msgs, **fallback_kw)
+            raise
+
+    try:
+        return _apply(messages)
+    except Exception as exc:
+        has_system = any(isinstance(m, dict) and m.get("role") == "system" for m in messages)
+        if has_system and ("system" in str(exc).lower() or "role" in str(exc).lower()):
+            return _apply(_fold_system_into_first_user(messages))
+        raise
+
+
+def strip_thinking_blocks(text: str) -> str:
+    """Defensively strip any closed <think>...</think> reasoning block from decoded output."""
+    if "<think>" not in text:
+        return text
+    cleaned = re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL)
+    return cleaned.strip()
+
+
 def _is_chat_model(llm: str, hf_model_id: str) -> bool:
     lower_id = hf_model_id.lower()
     lower_llm = llm.lower()
-    if "base" in lower_llm or lower_id.endswith("-base"):
+    if lower_llm in BASE_MODELS or "base" in lower_llm or lower_id.endswith("-base"):
         return False
+    if lower_llm in CHAT_MODELS:
+        return True
     return (
         "instruct" in lower_id
         or "chat" in lower_id
         or "nilechat" in lower_id
-        or lower_llm in ("nilechat", "tiny-test")
+        or lower_id.endswith("-it")
     )
 
 
@@ -824,73 +939,89 @@ def run_evaluation(
                 flush=True,
             )
 
-        for genre in prompt_organization:
-            dialect_intersection = [
-                d for d in dialects if d in prompt_organization[genre]
-            ]
-            for dialect in dialect_intersection:
-                count_idx += 1
-                print("#####" * 10)
-                print(
-                    f"Running evaluation for {dialect} | {genre} | {effective_run_name} "
-                    f"({count_idx}/{total_evals})"
-                )
-                print("#####" * 10, flush=True)
+        evaluator = None
+        eval_kwargs = dict(
+            config=config,
+            use_cpu=use_cpu,
+            batch_size=batch_size,
+            lora_adapter=lora_adapter,
+            model_id_override=model_id_override,
+            max_new_tokens=max_new_tokens,
+        )
 
-                raw_prompts = prompt_organization[genre][dialect]
-                system_prompt, few_shot_examples = load_system_prompt_spec(
-                    system_prompt_file, task=task, dialect=dialect
-                )
-                nshot_prefix = lang2prefix.get(dialect)
-
-                prompts = _build_formatted_prompts(
-                    raw_prompts=raw_prompts,
-                    is_chat=is_chat,
-                    system_prompt=system_prompt,
-                    few_shot_examples=few_shot_examples,
-                    nshot_prefix=nshot_prefix,
-                    task=task,
-                )
-
-                # Clear any residual cache before instantiating split evaluator
-                gc.collect()
-                if torch.cuda.is_available() and not use_cpu:
-                    torch.cuda.empty_cache()
-
-                eval_kwargs = dict(
-                    config=config,
-                    use_cpu=use_cpu,
-                    batch_size=batch_size,
-                    lora_adapter=lora_adapter,
-                    model_id_override=model_id_override,
-                    max_new_tokens=max_new_tokens,
-                )
-                if task == "mt":
-                    evaluator = MTEvaluator(
-                        llm_type=llm, mt_direction=dialect, **eval_kwargs
+        try:
+            for genre in prompt_organization:
+                dialect_intersection = [
+                    d for d in dialects if d in prompt_organization[genre]
+                ]
+                for dialect in dialect_intersection:
+                    count_idx += 1
+                    print("#####" * 10)
+                    print(
+                        f"Running evaluation for {dialect} | {genre} | {effective_run_name} "
+                        f"({count_idx}/{total_evals})"
                     )
-                    refs = ref_organization[genre][dialect]
-                    mean_score_dict, outs = evaluator(prompts, refs)
-                else:
-                    evaluator = LingualEvaluator(
-                        llm_type=llm, dialect=dialect, **eval_kwargs
+                    print("#####" * 10, flush=True)
+
+                    raw_prompts = prompt_organization[genre][dialect]
+                    system_prompt, few_shot_examples = load_system_prompt_spec(
+                        system_prompt_file, task=task, dialect=dialect
                     )
-                    mean_score_dict, outs = evaluator(prompts)
+                    nshot_prefix = lang2prefix.get(dialect)
 
-                output_organization[genre][dialect] = mean_score_dict
-                out_prompt_organization[genre][dialect] = outs
-                samples_organization[genre][dialect] = evaluator.last_sample_records
+                    prompts = _build_formatted_prompts(
+                        raw_prompts=raw_prompts,
+                        is_chat=is_chat,
+                        system_prompt=system_prompt,
+                        few_shot_examples=few_shot_examples,
+                        nshot_prefix=nshot_prefix,
+                        task=task,
+                    )
 
-                with open(llm_out_pkl + "_scores.pkl", "wb") as f:
-                    pkl.dump(output_organization, f)
-                with open(llm_out_pkl + "_completions.pkl", "wb") as f:
-                    pkl.dump(out_prompt_organization, f)
+                    # Reuse loaded LLM + scoring models across splits for this llm/task
+                    if evaluator is None:
+                        gc.collect()
+                        if torch.cuda.is_available() and not use_cpu:
+                            torch.cuda.empty_cache()
+                        if task == "mt":
+                            evaluator = MTEvaluator(
+                                llm_type=llm, mt_direction=dialect, **eval_kwargs
+                            )
+                        else:
+                            evaluator = LingualEvaluator(
+                                llm_type=llm, dialect=dialect, **eval_kwargs
+                            )
+                    else:
+                        if task == "mt":
+                            evaluator.set_mt_direction(dialect)
+                        else:
+                            evaluator.dialect = dialect
 
-                print(f"[METRICS] {genre} / {dialect}: {mean_score_dict}", flush=True)
+                    if task == "mt":
+                        refs = ref_organization[genre][dialect]
+                        mean_score_dict, outs = evaluator(prompts, refs)
+                    else:
+                        mean_score_dict, outs = evaluator(prompts)
+
+                    output_organization[genre][dialect] = mean_score_dict
+                    out_prompt_organization[genre][dialect] = outs
+                    samples_organization[genre][dialect] = evaluator.last_sample_records
+
+                    with open(llm_out_pkl + "_scores.pkl", "wb") as f:
+                        pkl.dump(output_organization, f)
+                    with open(llm_out_pkl + "_completions.pkl", "wb") as f:
+                        pkl.dump(out_prompt_organization, f)
+
+                    print(f"[METRICS] {genre} / {dialect}: {mean_score_dict}", flush=True)
+                    gc.collect()
+                    if torch.cuda.is_available() and not use_cpu:
+                        torch.cuda.empty_cache()
+        finally:
+            if evaluator is not None:
                 del evaluator
-                gc.collect()
-                if torch.cuda.is_available() and not use_cpu:
-                    torch.cuda.empty_cache()
+            gc.collect()
+            if torch.cuda.is_available() and not use_cpu:
+                torch.cuda.empty_cache()
 
         out_data_organizer = OutDataOrganizer(
             data_dict=output_organization,

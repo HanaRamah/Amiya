@@ -45,6 +45,14 @@ All numbers below are computed directly from the committed A100 outputs in [`res
 2. **Task-aware Egyptian prompting (Variant 2) is the best overall multi-task system:** Adding `egy_fewshot_v2.json` boosts Monolingual ADI2 to `0.588` (+0.134), achieves the highest Cross-lingual ADI2 (**`0.477`**, +0.196; `95.6%` LID), and achieves the best MT across Avg chrF++ (**`0.508`**), spBLEU (**`0.356`**), and To-EGY ADI2 (**`0.214`**).
 3. **Chat-only LoRA (Variant 3) peaks on Monolingual (`0.610` ADI2, `0.908` NADI) but exhibits negative transfer on MT & Cross-lingual:** Because `kakugo-arz` contains exclusively multi-turn Egyptian chat (zero single-sentence MT pairs and minimal English-prompt → Egyptian-reply pairs), Variant 3 cuts wrong-dialect leakage to `4.0%` on Monolingual but develops turn-bleed / premature-EOS hallucination on MT (`41.3%` To-EGY LID failure, `0.340` chrF++) and defaults to English on `29.8%` of Cross-lingual prompts (`0.289` ADI2). Variant 4 (LoRA + Prompt) partially recovers Cross-lingual (`0.364` ADI2, `88.2%` LID) without recovering MT (`0.337` chrF++).
 
+### 4. Off-the-Shelf Model Sweep (`<10B` Closed Track, 18 Systems)
+
+We also evaluated **7 `<10B` open-weights models** (`llama_prompt` plus `qwen25-3b`, `qwen3-8b`, `gemma2-9b`, `fanar`, `fanar-base`, `karnak` both zero-shot and prompted with `src/prompts/egy_fewshot_v2.json` in `results_sweep/`), merged read-only with `results/` in [`results_sweep/analysis/`](results_sweep/analysis/) (23,382 total generations). See [`docs/MODEL_COMPARISON.md`](docs/MODEL_COMPARISON.md), [`results_sweep/analysis/bootstrap_significance.md`](results_sweep/analysis/bootstrap_significance.md), [`results_sweep/analysis/qualitative_showdown.md`](results_sweep/analysis/qualitative_showdown.md), and [`paper/figures/fig_pareto_frontier.png`](paper/figures/fig_pareto_frontier.png).
+
+- **Best overall multi-task & cross-lingual system:** **`Karnak-6B-v1.0 + EGY Prompt`** leads all 18 systems on Cross-lingual ADI2 (**`0.508`**) and To-EGY MT ADI2 (**`0.387`**), while tying `NileChat-3B + EGY Prompt` on Avg MT chrF++ (**`0.508`**). Zero-shot `Karnak-6B-v1.0` also achieves the highest Avg MT chrF++ (**`0.516`**).
+- **Best monolingual ADI2:** `Fanar-1-9B-Base (ZS)` (**`0.661`**) and `Gemma-2-9B-IT + EGY Prompt` (**`0.604`**, `1.000` LID), alongside `NileChat-3B + LoRA` (**`0.610`**).
+- **Consistent prompt lift:** `egy_fewshot_v2.json` boosts Monolingual ADI2 by `+0.335` to `+0.402` and Cross-lingual ADI2 by `+0.180` to `+0.284` across general and Arabic-centric chat models (`Gemma-2-9B-IT`, `Fanar-1-9B-IT`, `Qwen3-8B`, `Qwen2.5-3B`).
+
 ---
 
 ## Repository Structure
@@ -64,7 +72,9 @@ All numbers below are computed directly from the committed A100 outputs in [`res
 │   └── analysis/prep_feature_data.py   # Upstream prompt/response extraction helpers
 ├── src/
 │   ├── train_qlora.py                  # Reproducible A100 bf16 LoRA / optional 4-bit QLoRA trainer + --dry-run
+│   ├── run_model_sweep.py              # Resume-safe orchestrator for <10B off-the-shelf model sweep
 │   ├── analyze_results.py              # Reads ONLY our outputs -> CSV, LaTeX tables, plots & error analysis
+│   ├── statistical_rigor.py            # Stratified paired bootstrap (B=10,000), Pareto plot & showdown
 │   └── prompts/
 │       ├── README.md                   # Prompt versioning & AMIYA data-compliance notes
 │       ├── egy_system_v1.txt           # Controlled Egyptian dialect system prompt (v1)
@@ -72,9 +82,14 @@ All numbers below are computed directly from the committed A100 outputs in [`res
 ├── notebooks/                          # Thin, fail-fast Google Colab A100 runner notebooks
 │   ├── 01_eval_baselines_a100.ipynb    # FLORES dev setup + Variant 1 (NileChat-3B) + Baseline (Llama-3.1-8B)
 │   ├── 02_train_lora_a100.ipynb        # Runs src/train_qlora.py on A100 & syncs adapter/curves to Drive
-│   └── 03_eval_ablations_and_report_a100.ipynb  # Runs Variants 2-4, correct_scores, analyze_results & zip bundle
+│   ├── 03_eval_ablations_and_report_a100.ipynb  # Runs Variants 2-4, correct_scores, analyze_results & zip bundle
+│   └── 04_model_sweep_a100.ipynb                # Runs <10B off-the-shelf model sweep & combined analysis
 ├── tests/smoke_data/                   # Minimal 2-row MT smoke fixture for local CPU verification only
+├── docs/
+│   ├── IMPLEMENTATION_PLAN.md          # Model-sweep engineering plan & bug fixes
+│   └── MODEL_COMPARISON.md             # Full 18-system comparison & prompt-lift analysis
 ├── results/                            # Committed Colab A100 outputs (15 run folders + results/analysis/)
+├── results_sweep/                      # Off-the-shelf model sweep outputs + combined results_sweep/analysis/
 ├── lora_training_logs/                 # Real A100 LoRA training curves, step logs & final eval metrics
 ├── paper/
 │   ├── figures/                        # Publication PNG figures embedded in paper/main.tex
@@ -198,16 +213,3 @@ cd ../.. && python3 src/analyze_results.py --results-dir al-qasida/llm_outputs -
 ## AI-Assistance Disclosure
 
 In accordance with course academic integrity guidelines, we disclose that AI coding assistants (Antigravity / Gemini) were used during repository scaffolding, code refactoring of the vendored `al-qasida` evaluation harness, boilerplate script structuring (`src/train_qlora.py`, `src/analyze_results.py`), LaTeX formatting templates, and debugging compatibility issues (`datasets 4.x`, NumPy 2.x fastText, Qwen2 chat-template handling). All experimental design decisions, AMIYA data selection and compliance checks, Colab A100 training/evaluation runs, error-analysis interpretation, and final paper writing/verification are authored and owned by the project team. No benchmark scores or citations were fabricated by any AI tool.
-
----
-
-## Individual Contributions
-
-> Every team member owns substantive modeling, implementation, or experimental work (not solely writing or slides).
-
-| Team Member | Student ID | Core Technical & Experimental Ownership |
-| :--- | :--- | :--- |
-| Fajr Muhammad Ali Abubakr Sideeq (`fajrabubakr27@gmail.com`) | `[ID]` | AL-QASIDA integration, FLORES `dev` pipeline, Baseline (`Llama-3.1-8B`) & Variant 1 (`NileChat-3B`) A100 evaluations, score-correction validation |
-| Nesma Nasser Galal (`nesmanasser162@gmail.com`) | `[ID]` | Prompt engineering & controlled ablation design (`src/prompts/egy_system_v1.txt`, `egy_fewshot_v2.json`), Variant 2 evaluation & MT direction routing analysis |
-| Moataz Ahmed Samir (`moatazahmedsamir135@gmail.com`) | `[ID]` | Approved AMIYA training data curation & compliance audit, `src/train_qlora.py` LoRA hyperparameter tuning & A100 training runs (Variants 3 & 4) |
-| Hana Ramah | `[ID]` | Quantitative/qualitative analysis pipeline (`src/analyze_results.py`), error taxonomy labeling (MSA drift vs. dialect confusion), statistical reporting & paper synthesis |

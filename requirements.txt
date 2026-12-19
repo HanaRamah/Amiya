@@ -3,7 +3,7 @@
 # Intentionally does NOT pin `torch`, `torchvision`, or `numpy` so Colab's native
 # CUDA PyTorch build and NumPy 2.x runtime are never clobbered.
 
-transformers>=4.49.0
+transformers>=4.51.0
 accelerate>=1.0.0
 peft>=0.14.0
 datasets>=3.3.0
